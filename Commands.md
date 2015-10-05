@@ -1,3 +1,7 @@
+# Command output, return codes and messages
+
+# Commands
+
 ## Taxonomy Administration
 
 ### Wipe
@@ -12,8 +16,69 @@ Wipes the entire database including all taxonomies and records.
 
 Adds a new taxonomy with name taxonomy-name and DAG capability set to fix, prevent or false (disabled).
 
-### Setting a taxonomy to prevent DAG incompatibility
+### Prevent DAG incompatibility
 
 `dag-prevent -t|--taxonomy <taxonomy-name>`
 
-Sets taxonomy with name taxonomy-name to prevent updates which break DAG compatibility by introducing looping tag structures.
+Prevents taxonomy-name from accepting updates which would introduce DAG incompatibility. This effectively filters incompatible updates before they are actioned.
+
+For example, if we have the following tag structure:
+
+A > B > C
+
+then this setting would prevent adding the following tag link:
+
+C > A
+
+### Fix DAG incompatibility
+
+`dag-fix -t|--taxonomy <taxonomy-name>`
+
+Fixes updates to taxonomy-name which introduce DAG incompatibility. This fixes existing taxonomy structures to allow an update which would otherwise have introduced DAG incompatibility to proceed.
+
+For example, if we have the following tag structure:
+
+A > B > C
+
+then this setting would allow adding the following tag link:
+
+C > A
+
+by breaking the existing B > C link to leave the following tag structure:
+
+C > A > B
+
+### Disable DAG support
+
+`dag-false -t|--taxonomy <taxonomy-name>`
+
+This prevents updates which would otherwise introduce DAG compatible multiple parents.
+
+For example, if we have the following tag structure:
+
+A > B > C
+
+then this setting would allow adding the following tag link:
+
+X > B
+
+### Get current DAG support
+
+`dag? -t|--taxonomy <taxonomy-name>`
+
+Returns 'prevent', 'fix' or 'false' for taxonomy-name.
+
+### Deleting Taxonomies
+
+`delete-taxonomies -l|--list <taxonomy-name-list> [-d|-details]`
+
+Deletes the listed taxonomy-names.
+
+The --details flag causes the command to echo commentary on the taxonomies deleted. 
+
+### Rename a Taxonomy
+
+`rename-taxonomy -c|-t|--current|--taxonomy <taxonomy-name> -n|--new <new-name>`
+
+Renames taxonomy-name to new-name providing taxonomy-name exists and new-name is different from taxonomy-name, legal and not taken by another taxonomy.
+
