@@ -26,9 +26,11 @@ Wipes the entire database including all taxonomies and records.
 
 ### Adding a Taxonomy
 
-`add-taxonomy -t|--taxonomy <taxonomy-name> -d|--dag=<fix|prevent|false>`
+`add-taxonomy -t|--taxonomy <taxonomy-name> [-d|--dag=<fix|prevent|false>]`
 
-Adds a new taxonomy with name taxonomy-name and DAG capability set to fix, prevent or false (disabled).
+Adds a new taxonomy with name taxonomy-name.
+
+Use the optional --dag flag to set DAG capability to 'fix', 'prevent' or 'false' (disabled). Unspecified, new taxonomies are by default set to 'DAG-prevent'
 
 ### Prevent DAG incompatibility
 
@@ -88,11 +90,38 @@ Returns 'prevent', 'fix' or 'false' for taxonomy-name.
 
 Deletes the listed taxonomy-names.
 
-The --details flag causes the command to echo commentary on the taxonomies deleted. 
+The --details switch causes the command to echo commentary on the taxonomies deleted. 
 
 ### Rename a Taxonomy
 
 `rename-taxonomy -c|-t|--current|--taxonomy <taxonomy-name> -n|--new <new-name>`
 
 Renames taxonomy-name to new-name providing taxonomy-name exists and new-name is different from taxonomy-name, legal and not taken by another taxonomy.
+
+### Count Taxonomies
+
+`count-taxonomies [-t|--taxonomy <taxonomy-name>]`
+
+Without the option this simply returns the number of taxonomies.
+
+Use the optional taxonomy-name to confirm the existence of a specific taxonomy.
+
+### List Taxonomies
+
+`list-taxonomies [-t|--taxonomy <taxonomy-name> -r|-reverse -d|--details]`
+
+This lists taxonomies by name sorted alphabetically by default in ascending order.
+
+Use the optional --reverse switch to sort alphabetically in descending order.
+
+Use the optional --details switch to supplement this list with the following columns:
+
+* DAG setting
+* Number of tags
+* Number of tag hierarchies (or roots)
+* Number of folksonomy tags
+* Number of tag links
+* Number of albums
+
+Use the optional --taxonomy flag to limit the list to taxonomy-name.
 
