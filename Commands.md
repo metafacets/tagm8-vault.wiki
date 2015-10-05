@@ -1,4 +1,18 @@
-# Command output, return codes and messages
+# Command output
+
+Command output is returned by Semantic Server as an array comprising a return code and a result.
+
+## Return code
+
+A return code of 0 represents success and 1 represents failure
+
+## Result
+
+The result type is a product of the return code.
+
+The result of successful command execution may comprise a result value, message with supplementary details if requested.
+
+The result of a failed command will be an error message.
 
 # Commands
 
