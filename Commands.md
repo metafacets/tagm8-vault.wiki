@@ -131,4 +131,4 @@ Use the optional --taxonomy flag to limit the list to taxonomy-name.
 
 `add-tags -t|--taxonomy <taxonomy> -s|--syntax <tag-syntax> [-d|--details]`
 
-Adds tags represented by tag-syntax to taxonomy-name.
+Adds tags represented by tag-syntax to taxonomy-name. For details of this please see [Tag Syntax](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax).
