@@ -125,3 +125,10 @@ Use the optional --details switch to supplement this list with the following col
 
 Use the optional --taxonomy flag to limit the list to taxonomy-name.
 
+## Tag Administration
+
+### Adding Tags
+
+`add-tags -t|--taxonomy <taxonomy> -s|--syntax <tag-syntax> [-d|--details]`
+
+Adds tags represented by tag-syntax to taxonomy-name.
