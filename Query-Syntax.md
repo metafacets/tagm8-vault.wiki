@@ -1,0 +1,1 @@
+Tagged records may be queried using Domain Specific Query Language (DSQL) as follows.
