@@ -32,9 +32,7 @@ Adds a new taxonomy with name taxonomy-name.
 
 Use the optional --dag flag to set DAG capability to 'fix', 'prevent' or 'false' (disabled). Unspecified, new taxonomies are by default set to 'DAG-prevent'
 
-##Tag Administration
-
-##Item Administration and Query
+## Tag Administration
 
 ### Prevent DAG incompatibility
 
@@ -139,6 +137,6 @@ Adds tags represented by tag-syntax to taxonomy-name. For details of this please
 
 Use the --details switch to itemize the specific actions taken for each tag supplied in the tag-syntax.
 
-##Item Administration and Query
+## Item Administration and Query
 
 pending
