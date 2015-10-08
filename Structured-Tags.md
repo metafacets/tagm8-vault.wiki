@@ -35,5 +35,6 @@ Example queries would match the following:
 * _Select_ Animals excluding Fishes _would match_ Primate A, Bat A, Marsupial A and Reptile A.
 
 The key features of the above example are that:
+
 1. Data is only tagged by its most specific characteristics. For example, since Bat A is tagged as a Bat it does not also need to be tagged as a Mammal or an Animal.
 2. Queries using more abstract tags will automatically include items with nested tags. Hence a query for Mammals picks up items tagged as Bat, Primate or Marsupial.
