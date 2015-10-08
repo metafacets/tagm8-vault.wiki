@@ -138,3 +138,7 @@ Use the optional --taxonomy flag to limit the list to taxonomy-name.
 Adds tags represented by tag-syntax to taxonomy-name. For details of this please see [Tag Syntax](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax).
 
 Use the --details switch to itemize the specific actions taken for each tag supplied in the tag-syntax.
+
+##Item Administration and Query
+
+pending
