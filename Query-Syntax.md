@@ -10,6 +10,6 @@ where:
 
 `(` and `)` combine logic according to order of evaluation.
 
-`&` and `|` are logical operators. `A & B` represents the logical intersection matches only items tagged with both A and B. `A | B` represents logical union matches items tagged with only A, only B or both A and B.
+`&` and `|` are logical operators. `A & B` represents logical intersection matching only items tagged with both A and B. `A | B` represents logical union matching any items tagged with either A or B or both.
 
 `!` is the negation operator. `!A` represents anything not tagged with A.
