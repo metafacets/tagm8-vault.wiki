@@ -8,7 +8,7 @@ Tagged records may be queried using Domain Specific Query Language (DSQL) by com
 
 where:
 
-`(` and `)` combine logic according order of evaluation.
+`(` and `)` combine logic according to order of evaluation.
 
 `&` and `|` are logical operators. `A & B` represents the logical intersection matches only items tagged with both A and B. `A | B` represents logical union matches items tagged with only A, only B or both A and B.
 
