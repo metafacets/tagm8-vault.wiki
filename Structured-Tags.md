@@ -30,7 +30,7 @@ If the data items are added and tagged and follows:
 * Marsupial A > Marsupial
 
 Example queries would match the following:
-* _Select Primates and Bats and Cartilaginous fish _would match_ Shark A, Primate A and Bat A.
+* _Select_ Primates and Bats and Cartilaginous fish _would match_ Shark A, Primate A and Bat A.
 * _Select_ Primates _would match_ Primate A, Bat A and Marsupial A.
 * _Select_ Animals excluding Fishes _would match_ Primate A, Bat A, Marsupial A and Reptile A.
 
