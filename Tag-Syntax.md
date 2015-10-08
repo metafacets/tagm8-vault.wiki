@@ -30,6 +30,6 @@ and for folksonomy sets:
 
 `folk1, folk2, folk3`
 
-More complex structures may be created.
+More complex structures may be represented by combining these, for example:
 
 `Animal > [Bird, Fish > [Bony fish, Cartilaginous fish], Mammal > [Bat, Primate, Rodent]], folk1, folk2`
