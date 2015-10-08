@@ -2,7 +2,7 @@
   * Commands
   * Item Syntax
   * Directed Acyclic Graphs
-  * Getting started section of the Home page
+  * Getting Started section of the Home page with complete worked example.
 * Deploy:
   * tagm8-command as ruby executable (without bundle) or a JAR using JRuby.
   * tagm8-vault as ruby gem or executable or JAR.
