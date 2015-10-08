@@ -62,6 +62,8 @@ Tags may be updated directly or contextually via Item definition
 
 Tags defined directly remain even if all items using them are deleted.
 
+See also [Commands > Tag Administration](https://github.com/metafacets/tagm8-vault/wiki/Commands#tag-administration)
+
 ###Adding tags
 
 `add-tags -t taxonomy-name -s tag-syntax` adds tags to the specified taxonomy using the supplied syntax. New tags and or structure get instantiated. For example:
@@ -90,6 +92,8 @@ Contextually defined tags remain only as long as they are used by items.
 
 Item definitions may reference, add and reference, or delete tags in their content lines.
 
+See also [Commands > Item Administration and Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#item-administration-and-query)
+
 ###Item Tagging
 
 `add-item -t mytax -a myablum -i item1 -c item1 content #A,B` adds new item1 to myalbum in mytax tagged by A and B. If tags A or B don't exist they will only get used if and when they are later added.
@@ -101,5 +105,3 @@ Item definitions may reference, add and reference, or delete tags in their conte
 ###Item Tag Deletion
 
 `add-item -t mytax -a myablum -i item1 -c item1 content -#A,B` adds new item1 to myalbum in mytax removing tags A and B from mytax.
-
-See also [Commands > Item Administration and Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#item-administration-and-query)
