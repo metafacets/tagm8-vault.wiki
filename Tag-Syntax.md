@@ -102,4 +102,4 @@ Item definitions may reference, add and reference, or delete tags in their conte
 
 `add-item -t mytax -a myablum -i item1 -c item1 content -#A,B` adds new item1 to myalbum in mytax removing tags A and B from mytax.
 
-See also (https://github.com/metafacets/tagm8-vault/wiki/Commands#item-administration-and-query)
+See also [Commands > Item Administration and Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#item-administration-and-query)
