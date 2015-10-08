@@ -30,6 +30,24 @@ and for folksonomy sets:
 
 `folk1, folk2, folk3`
 
-More complex structures may be represented by combining these, for example:
+More complex structures may be defined by combining these, for example:
 
-`Animal > [Bird, Fish > [Bony fish, Cartilaginous fish], Mammal > [Bat, Primate, Rodent]], folk1, folk2`
+`Animal > [Bird, Fish > [Bony fish, Cartilaginous fish], Mammal > [Bat, Primate, Rodent]], folk1, folk2, folk3`
+
+This represents the following taxonomy with 9 structured tags in 1 hierachy:
+
+* Animal
+  * Bird
+  * Fish
+    * Bony Fish
+    * Cartilaginous fish
+  * Mammal
+    * Bat
+    * Primate
+    * Rodent
+
+and 3 folksonomy tags:
+
+* folk1
+* folk2
+* folk3
