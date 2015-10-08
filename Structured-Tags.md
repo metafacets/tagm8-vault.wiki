@@ -29,7 +29,10 @@ If the data items are added and tagged and follows:
 * Reptile A > Reptile
 * Marsupial A > Marsupial
 
-Then a query to select Primates and Bats and Cartilaginous fish would return Shark A, Primate A and Bat A. A query to select Primates would return Primate A, Bat A and Marsupial A. Selecting Animals excluding Fishes would return Primate A, Bat A, Marsupial A and Reptile A.
+Example queries would match the following:
+* Select _Primates and Bats and Cartilaginous fish_ would match _Shark A, Primate A and Bat A_.
+* Select _Primates_ would match _Primate A, Bat A and Marsupial A_.
+* Select _Animals excluding Fishes_ would match _Primate A, Bat A, Marsupial A and Reptile A_.
 
 The key features of the above example are that:
 1. Data is only tagged by its most specific characteristics. For example, since Bat A is tagged as a Bat it does not also need to be tagged as a Mammal or an Animal.
