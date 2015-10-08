@@ -12,8 +12,8 @@ The Semantic Engine comprise 3 key sub components:
 
 1. A taxonomy manager supporting taxonomy and tag administration.
 2. A tagged record manager.
-3. A query engine.
+3. A record query engine.
 
-Domain Specific Languages handle tag administration and Querying, both leveraging features of the Ruby interpreter. In particular the query engine accepts Boolean algebra expressed in terms of tags which it converts to matching record sets before submitting to the Ruby interpreter for evaluation. It’s a simple and effective solution for delivering a full featured semantically aware Query facility.
+Domain Specific Languages (DSL)s handle tag administration, record definition and query, leveraging the Ruby interpreter. For example, the query engine accepts Boolean algebra expressed in terms of tags which it converts to matching record sets before submitting to the Ruby interpreter for evaluation. It’s a simple and effective solution for delivering a full featured semantically aware query facility.
 
 The Façade design pattern has been used to support an integrated command line server accessed via DRuby. A corresponding DRuby command line client is provided exploiting GLI.
