@@ -1,6 +1,5 @@
 * Complete wiki documentation including the following pages:
   * Commands
-  * Item Syntax
   * Directed Acyclic Graphs
   * Getting Started section of the Home page with complete worked example
 * New commands:
