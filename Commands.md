@@ -133,7 +133,17 @@ Use the optional --taxonomy flag to limit the list to taxonomy-name.
 
 Adds tags represented by tag-syntax to taxonomy-name. For details of this please see [Tag Syntax](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax).
 
-Use the --details switch to itemize the specific actions taken for each tag supplied in the tag-syntax.
+Use the --details switch to itemize the tags added.
+
+### Deleting Tags
+
+`delete-tags -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-b|--branch -d|--details]`
+
+Deletes listed tags found in taxonomy-name.
+
+Use the --branch switch to delete listed tags and their descendants. Otherwise the children of a deleted tag are connected to its parent, preserving the specific tag branches involved.
+
+Use the --details switch to itemize the tags deleted.
 
 ## Album Administration and Query
 
