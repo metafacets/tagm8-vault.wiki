@@ -5,6 +5,7 @@ Tagged records may be queried using Domain Specific Query Language (DSQL) by com
 * _query_ Primate|Bat|Cartilaginous_fish
 * _query_ (Primate|Fish)&Pet
 * _query_ Primate&!Pet
+* _query_ Primate&!(Pet|Zoo)
 
 where:
 
