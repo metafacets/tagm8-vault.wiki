@@ -3,10 +3,15 @@
 Tagged records may be queried using Domain Specific Query Language (DSQL) by combining tags with standard Ruby boolean algebra operators. For example:
 
 `Primate`
+
 `!Primate`
+
 `Primate|Bat|Cartilaginous_fish`
+
 `(Primate|Fish)&Pet`
+
 `Primate&!Pet`
+
 `Primate&!(Pet|Zoo)`
 
 where:
@@ -22,10 +27,15 @@ where:
 The example query syntax above may be evaluated with the following commands:
 
 `query -t mytax -a myalbum -q Primate`
+
 `query -t mytax -a myalbum -q !Primate`
+
 `query -t mytax -a myalbum -q Primate|Bat|Cartilaginous_fish`
+
 `query -t mytax -a myalbum -q (Primate|Fish)&Pet`
+
 `query -t mytax -a myalbum -q Primate&!Pet`
+
 `query -t mytax -a myalbum -q Primate&!(Pet|Zoo)`
 
 Command options are available to return more detailed results with or without Item content and fully resolved Item names. See [Command > Query Items](https://github.com/metafacets/tagm8-vault/wiki/Commands#query-items) for further details.
