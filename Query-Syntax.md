@@ -38,4 +38,8 @@ The example query syntax above may be evaluated with the following commands:
 
 `query -t mytax -a myalbum -q Primate&!(Pet|Zoo)`
 
-Command options are available to return more detailed results with or without Item content and fully resolved Item names. See [Command > Query Items](https://github.com/metafacets/tagm8-vault/wiki/Commands#query-items) for further details.
+The taxonomy and album flags are optional, if omitted results will span albums or taxonomies.
+
+Further command options are available to return more detailed results with or without Item content and fully resolved Item names.
+
+See [Command > Query Items](https://github.com/metafacets/tagm8-vault/wiki/Commands#query-items) for further details.
