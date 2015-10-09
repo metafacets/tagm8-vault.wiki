@@ -142,3 +142,7 @@ pending
 ## Item Administration and Query
 
 pending
+
+### Query Items
+
+pending
