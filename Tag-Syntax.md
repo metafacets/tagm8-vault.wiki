@@ -62,7 +62,7 @@ Tags may be updated directly or contextually via Item definition
 
 Tags defined directly remain even if all Items using them are deleted.
 
-See also [Commands > Tag Administration](https://github.com/metafacets/tagm8-vault/wiki/Commands#tag-administration)
+See also [Commands > Tag Administration and Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#tag-administration-and-query)
 
 ###Adding Tags
 
