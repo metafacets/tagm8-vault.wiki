@@ -36,7 +36,7 @@ More complex structures may be defined by combining these, for example:
 
 `Animal > [Bird, Fish > [Bony fish, Cartilaginous fish], Mammal > [Bat, Primate, Rodent]], folk1, folk2, folk3`
 
-This represents the following taxonomy with 9 structured tags in 1 hierachy:
+This represents the following Taxonomy with 9 structured Tags in 1 hierarchy:
 
 * Animal
   * Bird
@@ -60,48 +60,48 @@ Tags may be updated directly or contextually via Item definition
 
 ##Direct Tag Updates
 
-Tags defined directly remain even if all items using them are deleted.
+Tags defined directly remain even if all Items using them are deleted.
 
 See also [Commands > Tag Administration](https://github.com/metafacets/tagm8-vault/wiki/Commands#tag-administration)
 
-###Adding tags
+###Adding Tags
 
-`add-tags -t taxonomy-name -s tag-syntax` adds tags to the specified taxonomy using the supplied syntax. New tags and or structure get instantiated. For example:
+`add-tags -t taxonomy-name -s tag-syntax` adds Tags to the specified Taxonomy using the supplied syntax. New Tags and or structure get instantiated. For example:
 
-On the empty taxonomy mytax `add-tags -t mtax -s A,B` adds 2 folksonomy tags A and B.
+On the empty taxonomy mytax `add-tags -t mtax -s A,B` adds 2 folksonomy Tags A and B.
 
-`add-tags -t mtax -s A>B,C` will then make existing tag B a child of existing tag A converting these from folkonomy to structured tags and add new folkonomy C.
+`add-tags -t mtax -s A>B,C` will then make existing Tag B a child of existing Tag A converting these from folksonomy to structured Tags and add new folksonomy Tag C.
 
 See also [Commands > Adding Tags](https://github.com/metafacets/tagm8-vault/wiki/Commands#adding-tags)
 
-###Deleting tags
+###Deleting Tags
 
-`delete-tags -t taxonomy-name -s tag-syntax` removes existing tags from the specified taxonomy using the supplied syntax. The identified tags get removed ignoring any supplied structure.
+`delete-tags -t taxonomy-name -s tag-syntax` removes existing Tags from the specified Taxonomy using the supplied syntax. The identified Tags get removed ignoring any structure represented in the syntax.
 
 See also [Commands > Deleting tags](https://github.com/metafacets/tagm8-vault/wiki/Commands#deleting-tags)
 
-###Unlinking tags
+###Unlinking Tags
 
 As yet there is no unlink command.
 
-To unlink first delete then re-add without the link.
+To unlink first delete the Tags involved then re-add them without structure.
 
 ##Contextual Tag Updates
 
-Contextually defined tags remain only as long as they are used by items.
+Contextually defined Tags remain only as long as they are used by Items.
 
-Item definitions may reference, add and reference, or delete tags in their content lines.
+Item definitions may reference, add and reference, or delete Tags in their content lines.
 
 See also [Commands > Item Administration and Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#item-administration-and-query)
 
 ###Item Tagging
 
-`add-item -t mytax -a myablum -i item1 -c item1 content #A,B` adds new item1 to myalbum in mytax tagged by A and B. If tags A or B don't exist they will only get used if and when they are later added.
+`add-item -t mytax -a myablum -i item1 -c item1 content #A,B` adds new item1 to myalbum in mytax tagged by A and B. If either Tags A or B don't exist in mytax they will get added.
 
-###Item Tag Addition
+###Item Tag Definition
 
-`add-item -t mytax -a myablum -i item1 -c item1 content +#A,B` adds new item1 to myalbum in mytax tagged by A and B. If tags A or B don't exist they will only get added. Both tags A and B become item dependent, which means they will deleted if the last item using them is deleted.
+`add-item -t mytax -a myablum -i item1 -c item1 content +#A,B` adds new _untagged_ item1 to myalbum. If either Tags A or B don't exist in mytax they will get added. Both Tags A and B become Item dependent, which means they will get deleted when the last Item using them is deleted.
 
 ###Item Tag Deletion
 
-`add-item -t mytax -a myablum -i item1 -c item1 content -#A,B` adds new item1 to myalbum in mytax removing tags A and B from mytax.
+`add-item -t mytax -a myablum -i item1 -c item1 content -#A,B` adds new _untagged_ item1 to myalbum in mytax removing tags A and B from mytax.
