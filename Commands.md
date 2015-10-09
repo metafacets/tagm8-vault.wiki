@@ -22,13 +22,13 @@ The result of a failed command will be an error message.
 
 `$ wipe`
 
-Wipes the entire database including all taxonomies and records.
+Wipes the entire database including all Taxonomies and records held in Albums and Items.
 
 ### Adding a Taxonomy
 
 `add-taxonomy -t|--taxonomy <taxonomy-name> [-d|--dag=<fix|prevent|false>]`
 
-Adds a new taxonomy with name taxonomy-name.
+Adds a new Taxonomy with name taxonomy-name.
 
 Use the optional --dag flag to set DAG capability to 'fix', 'prevent' or 'false' (disabled). Unspecified, new taxonomies are by default set to 'DAG-prevent'
 
@@ -38,11 +38,11 @@ Use the optional --dag flag to set DAG capability to 'fix', 'prevent' or 'false'
 
 Prevents taxonomy-name from accepting updates which would introduce DAG incompatibility. This effectively filters incompatible updates before they are actioned.
 
-For example, if we have the following tag structure:
+For example, if we have the following Tag structure:
 
 A > B > C
 
-then this setting would prevent adding the following tag link:
+then this setting would prevent adding the following Tag link:
 
 C > A
 
@@ -50,17 +50,17 @@ C > A
 
 `dag-fix -t|--taxonomy <taxonomy-name>`
 
-Fixes updates to taxonomy-name which introduce DAG incompatibility. This fixes existing taxonomy structures to allow an update which would otherwise have introduced DAG incompatibility to proceed.
+Fixes updates to taxonomy-name which introduce DAG incompatibility. This fixes existing Taxonomy structures to allow an update which would otherwise have introduced DAG incompatibility to proceed.
 
-For example, if we have the following tag structure:
+For example, if we have the following Tag structure:
 
 A > B > C
 
-then this setting would allow adding the following tag link:
+then this setting would allow adding the following Tag link:
 
 C > A
 
-by breaking the existing B > C link to leave the following tag structure:
+by breaking the existing B > C link to leave the following Tag structure:
 
 C > A > B
 
@@ -70,11 +70,11 @@ C > A > B
 
 This prevents updates which would otherwise introduce DAG compatible multiple parents.
 
-For example, if we have the following tag structure:
+For example, if we have the following Tag structure:
 
 A > B > C
 
-then this setting would allow adding the following tag link:
+then this setting would allow adding the following Tag link:
 
 X > B
 
@@ -90,27 +90,27 @@ Returns 'prevent', 'fix' or 'false' for taxonomy-name.
 
 Deletes the listed taxonomy-names.
 
-The --details switch causes the command to echo commentary on the taxonomies deleted. 
+Use the --details switch to itemize the Taxonomies deleted. 
 
 ### Rename a Taxonomy
 
 `rename-taxonomy -c|-t|--current|--taxonomy <taxonomy-name> -n|--new <new-name>`
 
-Renames taxonomy-name to new-name providing taxonomy-name exists and new-name is different from taxonomy-name, legal and not taken by another taxonomy.
+Renames taxonomy-name to new-name providing taxonomy-name exists and new-name is different from taxonomy-name, legal and not taken by another Taxonomy.
 
 ### Count Taxonomies
 
 `count-taxonomies [-t|--taxonomy <taxonomy-name>]`
 
-Without the option this simply returns the number of taxonomies.
+Without the option this simply returns the number of Taxonomies.
 
-Use the optional taxonomy-name to confirm the existence of a specific taxonomy.
+Use the optional taxonomy-name to confirm the existence of a specific Taxonomy.
 
 ### List Taxonomies
 
 `list-taxonomies [-t|--taxonomy <taxonomy-name> -r|-reverse -d|--details]`
 
-This lists taxonomies by name sorted alphabetically by default in ascending order.
+This lists Taxonomies by name sorted alphabetically by default in ascending order.
 
 Use the optional --reverse switch to sort alphabetically in descending order.
 
@@ -129,21 +129,39 @@ Use the optional --taxonomy flag to limit the list to taxonomy-name.
 
 ### Adding Tags
 
-`add-tags -t|--taxonomy <taxonomy> -s|--syntax <tag-syntax> [-d|--details]`
+`add-tags -t|--taxonomy <taxonomy-name> -s|--syntax <tag-syntax> [-d|--details]`
 
-Adds tags represented by tag-syntax to taxonomy-name. For details of this please see [Tag Syntax](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax).
+Adds Tags represented by tag-syntax to taxonomy-name. For details of this please see [Tag Syntax](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax).
 
-Use the --details switch to itemize the tags added.
+Use the --details switch to itemize the Tags added.
 
 ### Deleting Tags
 
 `delete-tags -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-b|--branch -d|--details]`
 
-Deletes listed tags found in taxonomy-name.
+Deletes listed Tags found in taxonomy-name.
 
-Use the --branch switch to delete listed tags and their descendants. Otherwise the children of a deleted tag are connected to its parent, preserving the specific tag branches involved.
+Use the --branch switch to delete listed Tags and their descendants. Otherwise the children of a deleted Tag are connected to its parent, preserving the specific Tag branches involved.
 
-Use the --details switch to itemize the tags deleted.
+Use the --details switch to itemize the Tags deleted.
+
+### Rename Tag
+
+`rename-tag -t|--taxonomy <taxonomy-name> -c|--current|--tag <current-tag-name> -n|--new <new-tag-name>`
+
+Renames current-tag-name to new-tag-name in taxonomy-name.
+
+Errors are raised if the current-tag-name isn't found in taxonomy-name, or if the new-tag-name is invalid, already taken or is the same as the current-tag-name.
+
+### Count Tags
+
+`count-tags [-t|--taxonomy <taxonomy-name> -n|--name|--tag <tag-name>]`
+
+Counts Tags with tag-name if supplied in taxonomy-name if supplied.
+
+If tag-name isn't supplied it counts tags in either taxonomy-name, if supplied, or all Taxonomies.
+
+If taxonomy-name isn't supplied it counts either tag-name, if supplied in all Taxonomies.
 
 ## Album Administration and Query
 
