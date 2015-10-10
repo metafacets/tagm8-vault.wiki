@@ -1,4 +1,4 @@
-#Basic Syntax
+#Structure
 
 Tags are defined using a Domain Specific Language (DSL) where.
 
@@ -54,7 +54,7 @@ and 3 folksonomy tags:
 * folk2
 * folk3
 
-#Tag Administration
+#Usage
 
 Tags may be updated directly or contextually via Item definition
 
