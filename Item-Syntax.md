@@ -1,4 +1,4 @@
-#Basic Syntax
+#Structure
 
 Items (records) may be defined using a Domain Specific Language (DSL).
 
@@ -14,7 +14,7 @@ Content lines may optionally include [Contextual Item Tag Syntax](https://github
 
 `Paul Grignon\n#Author,Monetary_Reform,Film_Producer website www.digitalcoin.info`
 
-#Commands
+# Usage
 
 See also [Command > Item Administration and Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#item-administration-and-query)
 
