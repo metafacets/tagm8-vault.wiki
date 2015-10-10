@@ -1,4 +1,4 @@
-# Basic Syntax
+# Structure
 
 Tagged records may be queried using Domain Specific Query Language (DSQL) by combining tags with standard Ruby boolean algebra operators. For example:
 
@@ -22,7 +22,7 @@ where:
 
 `!` is the negation operator. `!A` represents anything not tagged with A.
 
-# Commands
+# Usage
 
 The example query syntax above may be evaluated with the following commands:
 
