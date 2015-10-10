@@ -15,3 +15,11 @@
     * [Tags ..](https://github.com/metafacets/tagm8-vault/wiki/Commands#tag-administration-and-query)
     * [Albums ..](https://github.com/metafacets/tagm8-vault/wiki/Commands#album-administration-and-query)
     * [Items ..](https://github.com/metafacets/tagm8-vault/wiki/Commands#item-administration-and-query)
+* Domain Specific Languages
+  * [Item Syntax](https://github.com/metafacets/tagm8-vault/wiki/Item-Syntax)
+  * [Tag Syntax](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax)
+  * [Query Syntax](https://github.com/metafacets/tagm8-vault/wiki/Query-Syntax)
+* Taxonomy Types
+  * [Structured Tags](https://github.com/metafacets/tagm8-vault/wiki/Structured-Tags)
+  * [Folksonomies](https://github.com/metafacets/tagm8-vault/wiki/Folksonomies)
+* [To Do](https://github.com/metafacets/tagm8-vault/wiki/To-Do)
