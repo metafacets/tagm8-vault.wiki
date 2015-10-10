@@ -1,4 +1,4 @@
-# Command output
+# Command Outputs
 
 Command output is returned by Semantic Server as an array comprising a return code and a result.
 
