@@ -14,7 +14,7 @@ The result of successful command execution may comprise a result value, message 
 
 The result of a failed command will be an error message.
 
-# Commands
+# Command Syntax
 
 ## Taxonomy Administration and Query
 
