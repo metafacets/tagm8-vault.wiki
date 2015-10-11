@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/metafacets/tagm8-vault/wiki)
   * [Introduction](https://github.com/metafacets/tagm8-vault/wiki#introduction)
+  * [Data Model](https://github.com/metafacets/tagm8-vault/wiki#data-model)
   * [Getting Started](https://github.com/metafacets/tagm8-vault/wiki#getting-started)
 * [Architecture](https://github.com/metafacets/tagm8-vault/wiki/Architecture)
 * [Features](https://github.com/metafacets/tagm8-vault/wiki/Features)
