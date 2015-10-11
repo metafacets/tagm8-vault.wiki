@@ -207,13 +207,13 @@ Use the `-d|--details` switch to include the following columns of Tag informatio
 * Number of Items tagged with the given Tag
 * If the Tag is Item dependent
 
-`list-tags` outputs a results table. Use the List Structure command to show tag hierarchies.
+`list-tags` outputs a results table. Use [List Structure](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-structure) to show tag hierarchies.
 
 ### List Structure
 
 ### List Ancestors
 
-### List Descendents
+### List Descendants
 
 By default 
 
