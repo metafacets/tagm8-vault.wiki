@@ -16,7 +16,7 @@ The result of a failed command will be an error message.
 
 ## Verification
 
-The results of commands are automatically verified after execution wherever possible.
+The results of commands are automatically verified after execution wherever possible. This uses a defensive programming implementation strategy.
 
 # Command Syntax
 
