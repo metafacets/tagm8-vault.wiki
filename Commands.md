@@ -285,4 +285,4 @@ The footer message reports how many of the total number of albums listed were fo
 
 ### Query Items
 
-pending
+See also [Domain Specific Languages > Query Syntax](https://github.com/metafacets/tagm8-vault/wiki/Query-Syntax)
