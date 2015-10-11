@@ -10,6 +10,7 @@
   * [Command Output](https://github.com/metafacets/tagm8-vault/wiki/Commands#command-output)
     * [Return Code](https://github.com/metafacets/tagm8-vault/wiki/Commands#return-code)
     * [Result](https://github.com/metafacets/tagm8-vault/wiki/Commands#result)
+    * [Verification](https://github.com/metafacets/tagm8-vault/wiki/Commands#verification)
   * [Command Syntax](https://github.com/metafacets/tagm8-vault/wiki/Commands#command-syntax)
     * [Taxonomies ..](https://github.com/metafacets/tagm8-vault/wiki/Commands#taxonomy-administration-and-query)
     * [Tags ..](https://github.com/metafacets/tagm8-vault/wiki/Commands#tag-administration-and-query)
