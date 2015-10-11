@@ -191,6 +191,32 @@ Counts Links between Tags within taxonomy-name. Link counts/Tag counts are a mea
 
 The `-t|--taxonomy` flag is mandatory.
 
+### List Tags
+
+`list-tags [-t|--taxonomy <taxonomy-name> -n|--name|--tag <tag> -r|-reverse -d|--details]`
+
+Use the optional `-t|--taxonomy` flag to limited the Tags listed to a specified Taxonomy. Otherwise this lists Tags from all Taxonomies.
+
+Use the optional `-n|--name|--tag` flag to limit listed Tags to the specified Tag. Otherwise this list all Tag Names within the specified scope.
+
+Use the optional `-r|-reverse` switch to sort listed Tags in descending alphabetic order. Otherwise Tags are listed in ascending alphabetic order.
+
+Use the `-d|--details` switch to include the following columns of Tag information in addition to name:
+
+* Tag type (root, branch, leaf, folksonomy)
+* Number of Items tagged with the given Tag
+* If the Tag is Item dependent
+
+`list-tags` outputs a results table. Use the List Structure command to show tag hierarchies.
+
+### List Structure
+
+### List Ancestors
+
+### List Descendents
+
+By default 
+
 ## Album Administration and Query
 
 pending
