@@ -265,9 +265,23 @@ Errors are raised if taxonomy-name isn't found, if it contains no albums, or if 
 
 The footer message reports how many of the total number of albums listed were found and deleted.
 
+### Rename Album
+
+### Count Albums
+
+### List Albums
+
 ## Item Administration and Query
 
-pending
+### Add Item
+
+### Delete Items
+
+### Rename Item
+
+### Count Items
+
+### List Items
 
 ### Query Items
 
