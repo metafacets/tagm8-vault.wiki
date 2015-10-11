@@ -211,11 +211,33 @@ Use the `-d|--details` switch to include the following columns of Tag informatio
 
 ### List Structure
 
+`list-structure -t|--taxonomy <taxonomy-name> [-r|--reverse]`
+
+List Tags showing hierarchical structure in taxonomy-name.
+
+Use the optional `-r|--reverse` switch to order sibling Tags in descending alphabetical order. Otherwise siblings get listed in ascending alphabetic order.
+
+The footer message reports the number of Tag hierarchies found, the total number of structured Tags found and their total link count.
+
 ### List Ancestors
+
+`list-ancestors -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-r|--reverse]`
+
+Particularly useful for DAG taxonomies this lists ancestor Tags common to tag-list found in taxonomy-name.
+
+Use the optional `-r|--reverse` switch to sort Tags listed in descending alphabetical order. Otherwise Tags get sorted in ascending alphabetic order.
+
+The footer message reports the total number of common ancestor Tags found.
 
 ### List Descendants
 
-By default 
+`list-descendants -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-r|--reverse]`
+
+Particularly useful for DAG taxonomies this lists descendant Tags common to tag-list found in taxonomy-name.
+
+Use the optional `-r|--reverse` switch to sort Tags listed in descending alphabetical order. Otherwise Tags get sorted in ascending alphabetic order.
+
+The footer message reports the total number of common descendant Tags found. 
 
 ## Album Administration and Query
 
