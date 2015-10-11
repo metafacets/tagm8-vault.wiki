@@ -10,13 +10,15 @@ A return code of 0 represents success and 1 represents failure
 
 The result type is a product of the return code.
 
-The result of successful command execution may comprise a result value, message with supplementary details if requested. Thus if a Taxonomy, Tag, Album or Item are reported as having been added, deleted or renamed this will have been automatically confirmed after execution.
+The result of successful command execution may comprise a result value, message with supplementary details if requested.
 
 The result of a failed command will be an error message.
 
 ## Verification
 
 The results of commands are automatically verified after execution wherever possible. This uses a defensive programming implementation strategy.
+
+Thus if a Taxonomy, Tag, Album or Item are reported as having been added, deleted or renamed this will have been automatically confirmed after execution.
 
 # Command Syntax
 
