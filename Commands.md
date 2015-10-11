@@ -14,6 +14,10 @@ The result of successful command execution may comprise a result value, message 
 
 The result of a failed command will be an error message.
 
+## Verification
+
+All commands that can be, are independently verified during execution.
+
 # Command Syntax
 
 ## Taxonomy Administration and Query
@@ -241,7 +245,25 @@ The footer message reports the total number of common descendant Tags found.
 
 ## Album Administration and Query
 
-pending
+### Add Album
+
+`add-album -a|--album <album-name>  -t|--taxonomy <taxonomy-name>`
+
+Adds album-name to taxonomy-name.
+
+Errors are raised if album-name is invalid or already taken by taxonomy-name, and if taxonomy-name isn't found.
+
+### Delete Albums
+
+`delete-albums -t|--taxonomy <taxonomy-name> -l|--list <album-list> [-d|--details]`
+
+Deletes the Albums listed in album-list found in taxonomy-name.
+
+Use the optional `-d|--details` switch to itemize the Albums deleted.
+
+Errors are raised if taxonomy-name isn't found, if it contains no albums, or if none of the albums listed belong to taxonomy-name.
+
+The footer message reports how many of the total number of albums listed were found and deleted.
 
 ## Item Administration and Query
 
