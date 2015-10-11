@@ -171,7 +171,7 @@ Counts Root Tags within taxonomy-name.
 
 Root Tags have children but no parents. Therefore their count represents the number of hierarchies within the specified taxonomy.
 
-The -t|--taxonomy option is mandatory.
+The `-t|--taxonomy` option is mandatory.
 
 ### Count Folksonomies
 
@@ -181,7 +181,7 @@ Counts Folksonomy Tags within taxonomy-name.
 
 Folksonomy Tags have no parents and no children. They are therefore unstructured tags. However they can converted to structured tags by linking with other other Tags either as children or parents via the [Add Tags Command](https://github.com/metafacets/tagm8-vault/wiki/Commands#adding-tags).
 
-The -t|--taxonomy option is mandatory.
+The `-t|--taxonomy` option is mandatory.
 
 ### Count Links
 
@@ -189,7 +189,7 @@ The -t|--taxonomy option is mandatory.
 
 Counts Links between Tags within taxonomy-name. Link counts/Tag counts are a measure of the semantic richness of a Taxonomy.
 
-The -t|--taxonomy option is mandatory.
+The `-t|--taxonomy` option is mandatory.
 
 ## Album Administration and Query
 
