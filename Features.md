@@ -12,6 +12,6 @@ Data is tagged in the form of Items which may be grouped into Albums. One or mor
 
 Tags may be added to or deleted from their Taxonomy within the context of Items or via separate Taxonomy administration services. Tags added solely via items will be automatically removed if their source items are all deleted.
 
-Both Taxonomy and Item services automatically handle tag renaming and deletion as internally they link to tag identifiers from which tag names as they appear in Taxonomies and Item content are generated.
+Both Taxonomy and Item services automatically handle Tag renaming and deletion as internally they link to Tag identifiers from which Tag names as they appear in Taxonomies and Item content are generated.
 
 Queries may be confined to a single Album, or span multiple Albums and or Taxonomies.
