@@ -1,4 +1,6 @@
-# Command Outputs
+# Conventions
+
+Commands conform to the Ruby snake_case idiom.
 
 Command output is returned by Semantic Server as an array comprising a return code and a result.
 
@@ -32,7 +34,7 @@ Wipes the entire database including all Taxonomies and records held in Albums an
 
 ### Adding a Taxonomy
 
-`add-taxonomy -t|--taxonomy <taxonomy-name> [-d|--dag=<fix|prevent|false>]`
+`add_taxonomy -t|--taxonomy <taxonomy-name> [-d|--dag <fix|prevent|false>]`
 
 Adds a new Taxonomy with name taxonomy-name.
 
@@ -40,7 +42,7 @@ Use the optional --dag flag to set DAG capability to 'fix', 'prevent' or 'false'
 
 ### Prevent DAG incompatibility
 
-`dag-prevent -t|--taxonomy <taxonomy-name>`
+`dag_prevent -t|--taxonomy <taxonomy-name>`
 
 Prevents taxonomy-name from accepting updates which would introduce DAG incompatibility. This effectively filters incompatible updates before they are actioned.
 
@@ -54,7 +56,7 @@ C > A
 
 ### Fix DAG incompatibility
 
-`dag-fix -t|--taxonomy <taxonomy-name>`
+`dag_fix -t|--taxonomy <taxonomy-name>`
 
 Fixes updates to taxonomy-name which introduce DAG incompatibility. This fixes existing Taxonomy structures to allow an update which would otherwise have introduced DAG incompatibility to proceed.
 
@@ -72,7 +74,7 @@ C > A > B
 
 ### Disable DAG support
 
-`dag-false -t|--taxonomy <taxonomy-name>`
+`dag_false -t|--taxonomy <taxonomy-name>`
 
 This prevents updates which would otherwise introduce DAG compatible multiple parents.
 
@@ -92,7 +94,7 @@ Returns 'prevent', 'fix' or 'false' for taxonomy-name.
 
 ### Deleting Taxonomies
 
-`delete-taxonomies -l|--list <taxonomy-name-list> [-d|-details]`
+`delete_taxonomies -l|--list <taxonomy-name-list> [-d|-details]`
 
 Deletes the listed taxonomy-names.
 
@@ -100,13 +102,13 @@ Use the --details switch to itemize the Taxonomies deleted.
 
 ### Rename a Taxonomy
 
-`rename-taxonomy -c|-t|--current|--taxonomy <taxonomy-name> -n|--new <new-name>`
+`rename_taxonomy -c|-t|--current|--taxonomy <taxonomy-name> -n|--new <new-name>`
 
 Renames taxonomy-name to new-name providing taxonomy-name exists and new-name is different from taxonomy-name, legal and not taken by another Taxonomy.
 
 ### Count Taxonomies
 
-`count-taxonomies [-t|--taxonomy <taxonomy-name>]`
+`count_taxonomies [-t|--taxonomy <taxonomy-name>]`
 
 Without the option this simply returns the number of Taxonomies.
 
@@ -114,7 +116,7 @@ Use the optional taxonomy-name to confirm the existence of a specific Taxonomy.
 
 ### List Taxonomies
 
-`list-taxonomies [-t|--taxonomy <taxonomy-name> -r|-reverse -d|--details]`
+`list_taxonomies [-t|--taxonomy <taxonomy-name> -r|-reverse -d|--details]`
 
 This lists Taxonomies by name sorted alphabetically by default in ascending order.
 
@@ -135,7 +137,7 @@ Use the optional --taxonomy flag to limit the list to taxonomy-name.
 
 ### Adding Tags
 
-`add-tags -t|--taxonomy <taxonomy-name> -s|--syntax <tag-syntax> [-d|--details]`
+`add_tags -t|--taxonomy <taxonomy-name> -s|--syntax <tag-syntax> [-d|--details]`
 
 Adds Tags represented by tag-syntax to taxonomy-name. For details of this please see [Tag Syntax](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax).
 
@@ -143,7 +145,7 @@ Use the --details switch to itemize the Tags added.
 
 ### Deleting Tags
 
-`delete-tags -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-b|--branch -d|--details]`
+`delete_tags -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-b|--branch -d|--details]`
 
 Deletes listed Tags found in taxonomy-name.
 
@@ -153,7 +155,7 @@ Use the --details switch to itemize the Tags deleted.
 
 ### Rename Tag
 
-`rename-tag -t|--taxonomy <taxonomy-name> -c|--current|--tag <current-tag-name> -n|--new <new-tag-name>`
+`rename_tag -t|--taxonomy <taxonomy-name> -c|--current|--tag <current-tag-name> -n|--new <new-tag-name>`
 
 Renames current-tag-name to new-tag-name in taxonomy-name.
 
@@ -161,17 +163,17 @@ Errors are raised if the current-tag-name isn't found in taxonomy-name, or if th
 
 ### Count Tags
 
-`count-tags [-t|--taxonomy <taxonomy-name> -n|--name|--tag <tag-name>]`
+`count_tags [-t|--taxonomy <taxonomy-name> -n|--name|--tag <tag-name>]`
 
 Counts Tags with tag-name if supplied in taxonomy-name if supplied.
 
-If tag-name isn't supplied it counts tags in either taxonomy-name, if supplied, or all Taxonomies.
+If tag-name isn't supplied it counts Tags in taxonomy-name if supplied, or otherwise in all Taxonomies.
 
-If taxonomy-name isn't supplied it counts either tag-name, if supplied in all Taxonomies.
+If taxonomy-name isn't supplied it counts tag-name if supplied in all Taxonomies.
 
 ### Count Roots
 
-`count-roots -t|--taxonomy <taxonomy-name>`
+`count_roots -t|--taxonomy <taxonomy-name>`
 
 Counts Root Tags within taxonomy-name.
 
@@ -181,7 +183,7 @@ The `-t|--taxonomy` flag is mandatory.
 
 ### Count Folksonomies
 
-`count-folksonomies -t|--taxonomy <taxonomy-name>`
+`count_folksonomies -t|--taxonomy <taxonomy-name>`
 
 Counts Folksonomy Tags within taxonomy-name.
 
@@ -191,7 +193,7 @@ The `-t|--taxonomy` flag is mandatory.
 
 ### Count Links
 
-`count-links -t|--taxonomy <taxonomy-name>`
+`count_links -t|--taxonomy <taxonomy-name>`
 
 Counts Links between Tags within taxonomy-name. Link counts/Tag counts are a measure of the semantic richness of a Taxonomy.
 
@@ -199,11 +201,13 @@ The `-t|--taxonomy` flag is mandatory.
 
 ### List Tags
 
-`list-tags [-t|--taxonomy <taxonomy-name> -n|--name|--tag <tag> -r|-reverse -d|--details]`
+`list_tags [-t|--taxonomy <taxonomy-name> -n|--name|--tag <tag> -r|-reverse -d|--details]`
 
-Use the optional `-t|--taxonomy` flag to limited the Tags listed to a specified Taxonomy. Otherwise this lists Tags from all Taxonomies.
+Lists Tags with tag-name if supplied in taxonomy-name if supplied.
 
-Use the optional `-n|--name|--tag` flag to limit listed Tags to the specified Tag. Otherwise this list all Tag Names within the specified scope.
+If tag-name isn't supplied it lists Tags in taxonomy-name if supplied, or otherwise all Taxonomies.
+
+If taxonomy-name isn't supplied it lists Tags with tag-name if supplied in all Taxonomies. 
 
 Use the optional `-r|-reverse` switch to sort listed Tags in descending alphabetic order. Otherwise Tags are listed in ascending alphabetic order.
 
@@ -213,11 +217,11 @@ Use the `-d|--details` switch to include the following columns of Tag informatio
 * Number of Items tagged with the given Tag
 * If the Tag is Item dependent
 
-`list-tags` outputs a results table. Use [List Structure](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-structure) to show tag hierarchies.
+`list_tags` outputs a results table. Use [List Structure](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-structure) to show tag hierarchies.
 
 ### List Structure
 
-`list-structure -t|--taxonomy <taxonomy-name> [-r|--reverse]`
+`list_structure -t|--taxonomy <taxonomy-name> [-r|--reverse]`
 
 List Tags showing hierarchical structure in taxonomy-name.
 
@@ -227,7 +231,7 @@ The footer message reports the number of Tag hierarchies found, the total number
 
 ### List Ancestors
 
-`list-ancestors -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-r|--reverse]`
+`list_ancestors -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-r|--reverse]`
 
 Particularly useful for DAG taxonomies this lists ancestor Tags common to tag-list found in taxonomy-name.
 
@@ -237,7 +241,7 @@ The footer message reports the total number of common ancestor Tags found.
 
 ### List Descendants
 
-`list-descendants -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-r|--reverse]`
+`list_descendants -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-r|--reverse]`
 
 Particularly useful for DAG taxonomies this lists descendant Tags common to tag-list found in taxonomy-name.
 
@@ -249,7 +253,7 @@ The footer message reports the total number of common descendant Tags found.
 
 ### Add Album
 
-`add-album -a|--album <album-name>  -t|--taxonomy <taxonomy-name>`
+`add_album -a|--album <album-name>  -t|--taxonomy <taxonomy-name>`
 
 Adds album-name to taxonomy-name.
 
@@ -257,7 +261,7 @@ Errors are raised if album-name is invalid or already taken by taxonomy-name, an
 
 ### Delete Albums
 
-`delete-albums -t|--taxonomy <taxonomy-name> -l|--list <album-list> [-d|--details]`
+`delete_albums -t|--taxonomy <taxonomy-name> -l|--list <album-list> [-d|--details]`
 
 Deletes the Albums listed in album-list found in taxonomy-name.
 
@@ -269,12 +273,28 @@ The footer message reports how many of the total number of albums listed were fo
 
 ### Rename Album
 
-`rename-album [-t|--taxonomy <taxonomy-name>] -a|-c|--album|--current <current-album-name>`
-`                                             -n|--new <new-album-name>`
+`rename_album [-t|--taxonomy <taxonomy-name>] -a|-c|--album|--current <current-album-name> -n|--new <new-album-name>`
+
+Renames current-album-name as new-album-name in taxonomy-name.
+
+Errors are raised if taxonomy-name isn't found or doesn't contain current-album-name or if new-album-name is the same as current-album-name, invalid or already in use by taxonomy-name.
 
 ### Count Albums
 
+`count_albums [-t|--taxonomy <taxonomy-name> -a|--album <album-name>]`
+
+Counts Albums with album-name if supplied in taxonomy-name if supplied.
+
+If album-name isn't supplied it counts Albums in taxonomy-name if supplied, or otherwise in all Taxonomies.
+
+If taxonomy-name isn't supplied it counts album-name if supplied in all Taxonomies.
+
 ### List Albums
+
+`list_albums [-t|--taxonomy <taxonomy-name> -a|--album <album-name> -d -r -f|--fullnames <no|bottomup|topdown>]`
+
+
+
 
 ## Item Administration and Query
 
