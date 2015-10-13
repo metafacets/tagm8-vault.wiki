@@ -8,7 +8,7 @@ This is a prototype semantic engine which could drive a semantic desktop or vaul
 
 ## Data Model
 
-![Outline Data Model of tagm8-vault](https://github.com/metafacets/tagm8-vault/blob/master/Tagm8%20Model.png)
+![Outline Data Model of tagm8-vault](https://github.com/metafacets/tagm8-vault/blob/master/images/Data%20Model%20Outline.png)
 
 See also [Features](https://github.com/metafacets/tagm8-vault/wiki/Features) for more details.
 
