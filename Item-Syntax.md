@@ -20,6 +20,6 @@ See also [Command > Item Administration and Query](https://github.com/metafacets
 
 The example above may be expressed using any of the following command variants:
 
-`add-item -t mytax -a myalbum -s "Paul Grignon\n#Author,Monetary_Reform,Film_Producer website www.digitalcoin.info"`
+`add_item -t mytax -a myalbum -s "Paul Grignon\n#Author,Monetary_Reform,Film_Producer website www.digitalcoin.info"`
 
-`add-item -t mytax -a myalbum -i "Paul Grignon" -c "#Author,Monetary_Reform,Film_Producer website www.digitalcoin.info"`
+`add_item -t mytax -a myalbum -i "Paul Grignon" -c "#Author,Monetary_Reform,Film_Producer website www.digitalcoin.info"`
