@@ -40,7 +40,7 @@ Adds a new Taxonomy with name taxonomy-name.
 
 Use the optional --dag flag to set DAG capability to 'fix', 'prevent' or 'false' (disabled). Unspecified, new taxonomies are by default set to 'DAG-prevent'
 
-![add_taxonomy with before and after list](https://github.com/metafacets/tagm8-vault/blob/master/list_add_list_taxonomies.PNG)
+![add_taxonomy with before and after list](https://github.com/metafacets/tagm8-vault/blob/master/images/taxonomy_add_with_list_before_after.PNG)
 
 ### Prevent DAG incompatibility
 
@@ -102,7 +102,7 @@ Deletes the listed taxonomy-names.
 
 Use the --details switch to itemize the Taxonomies deleted.
 
-![delete_taxonomies with before and after list](https://github.com/metafacets/tagm8-vault/blob/master/list_delete_list_taxonomies.PNG)
+![delete_taxonomies with before and after list](https://github.com/metafacets/tagm8-vault/blob/master/images/taxonomy_delete_with_list_before_after.PNG)
 
 ### Rename a Taxonomy
 
@@ -110,7 +110,7 @@ Use the --details switch to itemize the Taxonomies deleted.
 
 Renames taxonomy-name to new-name providing taxonomy-name exists and new-name is different from taxonomy-name, legal and not taken by another Taxonomy.
 
-![rename_taxonomy with before and after list](https://github.com/metafacets/tagm8-vault/blob/master/list_rename_list_taxonomies.PNG)
+![rename_taxonomy with before and after list](https://github.com/metafacets/tagm8-vault/blob/master/images/taxonomy_rename_with_list_before_after.PNG)
 
 ### Count Taxonomies
 
@@ -120,7 +120,7 @@ Without the option this simply returns the number of Taxonomies.
 
 Use the optional taxonomy-name to confirm the existence of a specific Taxonomy.
 
-![count_taxonomies](https://github.com/metafacets/tagm8-vault/blob/master/count_taxonomies.PNG)
+![count_taxonomies](https://github.com/metafacets/tagm8-vault/blob/master/images/taxonomy_count.PNG)
 
 ### List Taxonomies
 
@@ -141,7 +141,7 @@ Use the optional --details switch to supplement this list with the following col
 
 Use the optional --taxonomy flag to limit the list to taxonomy-name.
 
-![list_taxonomies with details](https://github.com/metafacets/tagm8-vault/blob/master/list_taxonomies_details.PNG)
+![list_taxonomies with details](https://github.com/metafacets/tagm8-vault/blob/master/images/taxonomy_list_details.PNG)
 
 ## Tag Administration
 
@@ -229,7 +229,7 @@ Use the `-d|--details` switch to include the following columns of Tag informatio
 
 `list_tags` outputs a results table. Use [List Structure](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-structure) to show tag hierarchies.
 
-![list_tags with details](https://github.com/metafacets/tagm8-vault/blob/master/list_tags_details.PNG)
+![list_tags with details](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_list_details.PNG)
 
 ### List Structure
 
@@ -241,7 +241,7 @@ Use the optional `-r|--reverse` switch to order sibling Tags in descending alpha
 
 The footer message reports the number of Tag hierarchies found, the total number of structured Tags found and their total link count.
 
-![list_structure](https://github.com/metafacets/tagm8-vault/blob/master/list_structure.PNG)
+![list_structure](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_list_structure.PNG)
 
 ### List Ancestors
 
@@ -293,7 +293,7 @@ Renames current-album-name as new-album-name in taxonomy-name.
 
 Errors are raised if taxonomy-name isn't found or doesn't contain current-album-name or if new-album-name is the same as current-album-name, invalid or already in use by taxonomy-name.
 
-![rename_album with before and after list_albums](https://github.com/metafacets/tagm8-vault/blob/master/list_rename_list_album.PNG)
+![rename_album with before and after list_albums](https://github.com/metafacets/tagm8-vault/blob/master/images/album_rename_with_list_before_after.PNG)
 
 ### Count Albums
 
@@ -305,7 +305,7 @@ If album-name isn't supplied it counts Albums in taxonomy-name if supplied, or o
 
 If taxonomy-name isn't supplied it counts album-name if supplied in all Taxonomies.
 
-![counts_albums with name](https://github.com/metafacets/tagm8-vault/blob/master/count_albums_with_name.PNG)
+![counts_albums with name](https://github.com/metafacets/tagm8-vault/blob/master/images/album_count_with_name.PNG)
 
 ### List Albums
 
@@ -330,7 +330,7 @@ Set the `--fullnames` flag for return of Albums names as follows:
 * `bottomup` for Album names to be fully resolved bottom-up = album-name.taxonomy-name
 * 'no' to use unresolved Album names = album-name. This is the default.
 
-![list_albums with topdown fully resolved names and details](https://github.com/metafacets/tagm8-vault/blob/master/list_albums_topdown_details.PNG)
+![list_albums with topdown fully resolved names and details](https://github.com/metafacets/tagm8-vault/blob/master/images/album_list_topdown_details.PNG)
 
 ## Item Administration and Query
 
