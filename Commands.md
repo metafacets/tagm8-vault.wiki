@@ -22,7 +22,7 @@ Thus if a Taxonomy, Tag, Album or Item are reported as having been added, delete
 
 # Command Syntax
 
-## Taxonomy Administration and Query
+## Taxonomy Administration
 
 ### Wipe
 
@@ -131,7 +131,7 @@ Use the optional --details switch to supplement this list with the following col
 
 Use the optional --taxonomy flag to limit the list to taxonomy-name.
 
-## Tag Administration and Query
+## Tag Administration
 
 ### Adding Tags
 
@@ -245,7 +245,7 @@ Use the optional `-r|--reverse` switch to sort Tags listed in descending alphabe
 
 The footer message reports the total number of common descendant Tags found. 
 
-## Album Administration and Query
+## Album Administration
 
 ### Add Album
 
@@ -268,6 +268,9 @@ Errors are raised if taxonomy-name isn't found, if it contains no albums, or if 
 The footer message reports how many of the total number of albums listed were found and deleted.
 
 ### Rename Album
+
+`rename-album [-t|--taxonomy <taxonomy-name>] -a|-c|--album|--current <current-album-name>`
+`                                             -n|--new <new-album-name>`
 
 ### Count Albums
 
