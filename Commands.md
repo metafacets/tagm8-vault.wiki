@@ -273,11 +273,13 @@ The footer message reports how many of the total number of albums listed were fo
 
 ### Rename Album
 
-`rename_album [-t|--taxonomy <taxonomy-name>] -a|-c|--album|--current <current-album-name> -n|--new <new-album-name>`
+`rename_album -t|--taxonomy <taxonomy-name> -a|-c|--album|--current <current-album-name> -n|--new <new-album-name>`
 
 Renames current-album-name as new-album-name in taxonomy-name.
 
 Errors are raised if taxonomy-name isn't found or doesn't contain current-album-name or if new-album-name is the same as current-album-name, invalid or already in use by taxonomy-name.
+
+![rename_album with before and after list_albums](https://github.com/metafacets/tagm8-vault/blob/master/list_rename_list_album.PNG)
 
 ### Count Albums
 
@@ -288,6 +290,8 @@ Counts Albums with album-name if supplied in taxonomy-name if supplied.
 If album-name isn't supplied it counts Albums in taxonomy-name if supplied, or otherwise in all Taxonomies.
 
 If taxonomy-name isn't supplied it counts album-name if supplied in all Taxonomies.
+
+![counts_albums with name](https://github.com/metafacets/tagm8-vault/blob/master/count_albums_with_name.PNG)
 
 ### List Albums
 
@@ -311,6 +315,8 @@ Set the `--fullnames` flag for return of Albums names as follows:
 * `topdown` for Album names to be fully resolved top-down = taxonomy-name.album-name
 * `bottomup` for Album names to be fully resolved bottom-up = album-name.taxonomy-name
 * 'no' to use unresolved Album names = album-name. This is the default.
+
+![list_albums with topdown fully resolved names and details](https://github.com/metafacets/tagm8-vault/blob/master/list_albums_topdown_details.PNG)
 
 ## Item Administration and Query
 
