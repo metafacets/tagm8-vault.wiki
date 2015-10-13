@@ -8,7 +8,7 @@
 * [Features](https://github.com/metafacets/tagm8-vault/wiki/Features)
 * [Implementation](https://github.com/metafacets/tagm8-vault/wiki/Implementation)
 * [Commands](https://github.com/metafacets/tagm8-vault/wiki/Commands)
-  * [Command Output](https://github.com/metafacets/tagm8-vault/wiki/Commands#command-output)
+  * [Conventions](https://github.com/metafacets/tagm8-vault/wiki/Commands#conventions)
     * [Return Code](https://github.com/metafacets/tagm8-vault/wiki/Commands#return-code)
     * [Result](https://github.com/metafacets/tagm8-vault/wiki/Commands#result)
     * [Verification](https://github.com/metafacets/tagm8-vault/wiki/Commands#verification)
