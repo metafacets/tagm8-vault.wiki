@@ -229,6 +229,8 @@ Use the `-d|--details` switch to include the following columns of Tag informatio
 
 `list_tags` outputs a results table. Use [List Structure](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-structure) to show tag hierarchies.
 
+![list_tags with details](https://github.com/metafacets/tagm8-vault/blob/master/list_tags_details.PNG)
+
 ### List Structure
 
 `list_structure -t|--taxonomy <taxonomy-name> [-r|--reverse]`
@@ -238,6 +240,8 @@ List Tags showing hierarchical structure in taxonomy-name.
 Use the optional `-r|--reverse` switch to order sibling Tags in descending alphabetical order. Otherwise siblings get listed in ascending alphabetic order.
 
 The footer message reports the number of Tag hierarchies found, the total number of structured Tags found and their total link count.
+
+![list_structure](https://github.com/metafacets/tagm8-vault/blob/master/list_structure.PNG)
 
 ### List Ancestors
 
