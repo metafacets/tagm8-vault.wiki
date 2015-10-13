@@ -205,7 +205,7 @@ The `-t|--taxonomy` flag is mandatory.
 
 Lists Tags with tag-name if supplied in taxonomy-name if supplied.
 
-If tag-name isn't supplied it lists Tags in taxonomy-name if supplied, or otherwise all Taxonomies.
+If tag-name isn't supplied it lists Tags in taxonomy-name if supplied, or otherwise in all Taxonomies.
 
 If taxonomy-name isn't supplied it lists Tags with tag-name if supplied in all Taxonomies. 
 
@@ -293,8 +293,24 @@ If taxonomy-name isn't supplied it counts album-name if supplied in all Taxonomi
 
 `list_albums [-t|--taxonomy <taxonomy-name> -a|--album <album-name> -d -r -f|--fullnames <no|bottomup|topdown>]`
 
+Lists Albums with album-name if supplied in taxonomy-name if supplied.
 
+If album-name isn't supplied it lists Albums in taxonomy-name if supplied, or otherwise in all Taxonomies.
 
+If taxonomy-name isn't supplied it lists Albums with album-name if supplied in all Taxonomies.
+
+Use the optional -r|-reverse switch to sort listed Albums in descending alphabetic order. Otherwise Albums are listed in ascending alphabetic order.
+
+Use the `-d|--details` switch to include the following columns of Album information in addition to name:
+
+* Taxonomy name, if the `--fullnames` flag is set to `no` or unspecified.
+* Item count.
+
+Set the `--fullnames` flag for return of Albums names as follows:
+
+* `topdown` for Album names to be fully resolved top-down = taxonomy-name.album-name
+* `bottomup` for Album names to be fully resolved bottom-up = album-name.taxonomy-name
+* 'no' to use unresolved Album names = album-name. This is the default.
 
 ## Item Administration and Query
 
