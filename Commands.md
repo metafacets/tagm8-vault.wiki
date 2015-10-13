@@ -40,6 +40,8 @@ Adds a new Taxonomy with name taxonomy-name.
 
 Use the optional --dag flag to set DAG capability to 'fix', 'prevent' or 'false' (disabled). Unspecified, new taxonomies are by default set to 'DAG-prevent'
 
+![add_taxonomy with before and after list](https://github.com/metafacets/tagm8-vault/blob/master/list_add_list_taxonomies.PNG)
+
 ### Prevent DAG incompatibility
 
 `dag_prevent -t|--taxonomy <taxonomy-name>`
@@ -98,13 +100,17 @@ Returns 'prevent', 'fix' or 'false' for taxonomy-name.
 
 Deletes the listed taxonomy-names.
 
-Use the --details switch to itemize the Taxonomies deleted. 
+Use the --details switch to itemize the Taxonomies deleted.
+
+![delete_taxonomies with before and after list](https://github.com/metafacets/tagm8-vault/blob/master/list_delete_list_taxonomies.PNG)
 
 ### Rename a Taxonomy
 
 `rename_taxonomy -c|-t|--current|--taxonomy <taxonomy-name> -n|--new <new-name>`
 
 Renames taxonomy-name to new-name providing taxonomy-name exists and new-name is different from taxonomy-name, legal and not taken by another Taxonomy.
+
+![rename_taxonomy with before and after list](https://github.com/metafacets/tagm8-vault/blob/master/list_rename_list_taxonomies.PNG)
 
 ### Count Taxonomies
 
@@ -113,6 +119,8 @@ Renames taxonomy-name to new-name providing taxonomy-name exists and new-name is
 Without the option this simply returns the number of Taxonomies.
 
 Use the optional taxonomy-name to confirm the existence of a specific Taxonomy.
+
+![count_taxonomies](https://github.com/metafacets/tagm8-vault/blob/master/count_taxonomies.PNG)
 
 ### List Taxonomies
 
@@ -132,6 +140,8 @@ Use the optional --details switch to supplement this list with the following col
 * Number of albums
 
 Use the optional --taxonomy flag to limit the list to taxonomy-name.
+
+![list_taxonomies with details](https://github.com/metafacets/tagm8-vault/blob/master/list_taxonomies_details.PNG)
 
 ## Tag Administration
 
