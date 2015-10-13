@@ -66,17 +66,17 @@ See also [Commands > Tag Administration and Query](https://github.com/metafacets
 
 ###Adding Tags
 
-`add-tags -t taxonomy-name -s tag-syntax` adds Tags to the specified Taxonomy using the supplied syntax. New Tags and or structure get instantiated. For example:
+`add_tags -t taxonomy-name -s tag-syntax` adds Tags to the specified Taxonomy using the supplied syntax. New Tags and or structure get instantiated. For example:
 
 On the empty taxonomy mytax `add-tags -t mtax -s A,B` adds 2 folksonomy Tags A and B.
 
-`add-tags -t mtax -s A>B,C` will then make existing Tag B a child of existing Tag A converting these from folksonomy to structured Tags and add new folksonomy Tag C.
+`add_tags -t mtax -s A>B,C` will then make existing Tag B a child of existing Tag A converting these from folksonomy to structured Tags and add new folksonomy Tag C.
 
 See also [Commands > Adding Tags](https://github.com/metafacets/tagm8-vault/wiki/Commands#adding-tags)
 
 ###Deleting Tags
 
-`delete-tags -t taxonomy-name -s tag-syntax` removes existing Tags from the specified Taxonomy using the supplied syntax. The identified Tags get removed ignoring any structure represented in the syntax.
+`delete_tags -t taxonomy-name -s tag-syntax` removes existing Tags from the specified Taxonomy using the supplied syntax. The identified Tags get removed ignoring any structure represented in the syntax.
 
 See also [Commands > Deleting tags](https://github.com/metafacets/tagm8-vault/wiki/Commands#deleting-tags)
 
@@ -96,12 +96,12 @@ See also [Commands > Item Administration and Query](https://github.com/metafacet
 
 ###Item Tagging
 
-`add-item -t mytax -a myablum -i item1 -c item1 content #A,B` adds new item1 to myalbum in mytax tagged by A and B. If either Tags A or B don't exist in mytax they will get added.
+`add_item -t mytax -a myablum -i item1 -c item1 content #A,B` adds new item1 to myalbum in mytax tagged by A and B. If either Tags A or B don't exist in mytax they will get added.
 
 ###Item Tag Definition
 
-`add-item -t mytax -a myablum -i item1 -c item1 content +#A,B` adds new item1 to myalbum tagged by A and B. If either Tags A or B don't exist in mytax they will get added. Both Tags A and B become Item dependent, which means they will get deleted when the last Item using them is deleted.
+`add_item -t mytax -a myablum -i item1 -c item1 content +#A,B` adds new item1 to myalbum tagged by A and B. If either Tags A or B don't exist in mytax they will get added. Both Tags A and B become Item dependent, which means they will get deleted when the last Item using them is deleted.
 
 ###Item Tag Deletion
 
-`add-item -t mytax -a myablum -i item1 -c item1 content -#A,B` adds new item1 to myalbum in mytax removing tags A and B from mytax.
+`add_item -t mytax -a myablum -i item1 -c item1 content -#A,B` adds new item1 to myalbum in mytax removing tags A and B from mytax.
