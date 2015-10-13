@@ -1,6 +1,6 @@
 As the Outline Data Model below shows the vault may contain 1 or more Taxonomies.
 
-![Outline Data Model](https://github.com/metafacets/tagm8-vault/blob/master/Tagm8%20Model.png)
+![Outline Data Model](https://github.com/metafacets/tagm8-vault/blob/master/images/Data%20Model%20Outline.png)
 
 Taxonomies comprise either Structured Tags or Folksonomy Tags.
 
