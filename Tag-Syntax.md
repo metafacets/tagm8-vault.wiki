@@ -56,7 +56,9 @@ and 3 folksonomy tags:
 
 #Usage
 
-Tags may be updated directly or contextually via Item definition
+Tags may be updated directly or contextually via Item definition.
+
+For compatibility with Command Line interpretation `>` and `<` tag syntax operators are replaced with `\` and `/` respectively.
 
 ##Direct Tag Updates
 
@@ -70,7 +72,7 @@ See also [Commands > Tag Administration and Query](https://github.com/metafacets
 
 On the empty taxonomy mytax `add-tags -t mtax -s A,B` adds 2 folksonomy Tags A and B.
 
-`add_tags -t mtax -s A>B,C` will then make existing Tag B a child of existing Tag A converting these from folksonomy to structured Tags and add new folksonomy Tag C.
+`add_tags -t mtax -s A\B,C` will then make existing Tag B a child of existing Tag A converting these from folksonomy to structured Tags and add new folksonomy Tag C.
 
 See also [Commands > Adding Tags](https://github.com/metafacets/tagm8-vault/wiki/Commands#adding-tags)
 
