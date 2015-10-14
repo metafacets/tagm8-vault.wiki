@@ -157,6 +157,10 @@ Use the --details switch to itemize the Tags added.
 
 Note the usage of the command line tag syntax operator `\` in place of `>`. Also use `/` in place of `<`. These are to avoid confusion with standard command line output redirection operators.
 
+The example below connects folksonomy tag3 to the leaves of both hierarchies, illustrating support for multiple inheritance:
+
+![add_tags with multiple inheritance](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_add_details_with_list_before_after_2.PNG)
+
 ### Deleting Tags
 
 `delete_tags -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-b|--branch -d|--details]`
@@ -259,6 +263,8 @@ Use the optional `-r|--reverse` switch to sort Tags listed in descending alphabe
 
 The footer message reports the total number of common ancestor Tags found.
 
+![list_ancestors with list_structure](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_list_ancestors.PNG)
+
 ### List Descendants
 
 `list_descendants -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-r|--reverse]`
@@ -267,7 +273,9 @@ Particularly useful for DAG taxonomies this lists descendant Tags common to tag-
 
 Use the optional `-r|--reverse` switch to sort Tags listed in descending alphabetical order. Otherwise Tags get sorted in ascending alphabetic order.
 
-The footer message reports the total number of common descendant Tags found. 
+The footer message reports the total number of common descendant Tags found.
+
+![list_descendants with list_ancestors](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_list_descendants.PNG)
 
 ## Album Administration
 
