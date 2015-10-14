@@ -153,6 +153,10 @@ Adds Tags represented by tag-syntax to taxonomy-name. For details of this please
 
 Use the --details switch to itemize the Tags added.
 
+![add_tags with details showing before and after list_structure](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_add_details_with_list_before_after.PNG)
+
+Note the usage of the command line tag syntax operator `\` in place of `>`. Also use `/` in place of `<`. These are to avoid confusion with standard command line output redirection operators.
+
 ### Deleting Tags
 
 `delete_tags -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-b|--branch -d|--details]`
@@ -162,6 +166,8 @@ Deletes listed Tags found in taxonomy-name.
 Use the --branch switch to delete listed Tags and their descendants. Otherwise the children of a deleted Tag are connected to its parent, preserving the specific Tag branches involved.
 
 Use the --details switch to itemize the Tags deleted.
+
+![delete_tags with details showing before and after list_structure](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_delete_details_with_list_before_after.PNG)
 
 ### Rename Tag
 
