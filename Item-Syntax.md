@@ -18,11 +18,17 @@ Content lines may optionally include [Contextual Item Tag Syntax](https://github
 
 ## Character substitutions
 
-`\`  for Tag syntax parent-of operator `>`. E.g. Animal\Mammal
+`\`  for Tag syntax parent-of operator `>`.
+     
+     E.g. `Animal\Mammal`
 
-`/`  for Tag syntax child-of operator `<`. E.g. Mammal/Animal
+`/`  for Tag syntax child-of operator `<`.
 
-`^`  for Item syntax new-line operator `\n`. E.g. `Paul Grignon^#Author,Monetary_Reform,Film_Producer`
+     E.g. `Mammal/Animal`
+
+`^`  for Item syntax new-line operator `\n`.
+
+     E.g. `Paul Grignon^#Author,Monetary_Reform,Film_Producer`
 
 Since command line Tag Syntax uses '\' and `/` for `>` and `<` respectively to avoid conflict with OS pipe operators its also necessary to use `^` instead of `\n` for Item content new line.
 
