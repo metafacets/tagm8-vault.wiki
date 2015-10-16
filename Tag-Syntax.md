@@ -116,7 +116,7 @@ See also [Commands > Item Administration and Query](https://github.com/metafacet
 
 ###Item Tag Definition
 
-`add_item -t mytax -a myablum -i item1 -c "item1 content +#A,B"` adds new item1 to myalbum tagged by A and B. If either Tags A or B don't exist in mytax they will get added. Both Tags A and B become Item dependent, which means they will get deleted when the last Item using them is deleted.
+`add_item -t mytax -a myablum -i item1 -c "item1 content +#A,B #B"` adds new item1 to myalbum tagged only by B. If either Tags A or B don't exist in mytax they will get added. Both Tags A and B become Item dependent, which means they will get deleted when the last Item using them is deleted.
 
 ###Item Tag Deletion
 
