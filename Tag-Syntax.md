@@ -116,7 +116,7 @@ See also [Commands > Item Administration and Query](https://github.com/metafacet
 
 ###Item Tag Definition
 
-`add_item -t tax1 -a alm1 -s "itm3^+#itag1\itag1a\itag1b, #itag1b\sharedleaf^content3.1^contant3.2"` adds new itm3 to alm1 tagged by itag1b and sharedleaf. Where itag1, itag1a and itag1b are item dependent as illustrated in the screen grab below:
+`add_item -t tax1 -a alm1 -s "itm3^+#itag1\itag1a\itag1b, #itag1b\sharedleaf^content3.1^contant3.2"` adds new itm3 to alm1 tagged by itag1b and sharedleaf. Item dependent Tags itag1, itag1a and itag1b are all added to tax1 as illustrated in the screen grab below:
 
 ![add_item with lists before and after](https://github.com/metafacets/tagm8-vault/blob/master/images/item_add_with_lists_before_after.PNG)
 
