@@ -112,11 +112,19 @@ See also [Commands > Item Administration and Query](https://github.com/metafacet
 
 ###Item Tagging
 
-`add_item -t mytax -a myablum -i item1 -c "item1 content #A,B"` adds new item1 to myalbum in mytax tagged by A and B. If either Tags A or B don't exist in mytax they will get added.
+`add_item -t tax1 -a alm1 -i itm3 -c "#A,B"` adds new itm3 to alm1 in tax1 tagged by A and B. If either Tags A or B don't exist in tax1 they will get added.
 
 ###Item Tag Definition
 
-`add_item -t mytax -a myablum -i item1 -c "item1 content +#A,B #B"` adds new item1 to myalbum tagged only by B. If either Tags A or B don't exist in mytax they will get added. Both Tags A and B become Item dependent, which means they will get deleted when the last Item using them is deleted.
+`add_item -t tax1 -a alm1 -s "itm3^+#itag1\itag1a\itag1b, #itag1b\sharedleaf^content3.1^contant3.2"` adds new itm3 to alm1 tagged by itag1b and sharedleaf. Where itag1, itag1a and itag1b are item dependent as illustrated in the screen grab below:
+
+![add_item with lists before and after](https://github.com/metafacets/tagm8-vault/blob/master/images/item_add_with_lists_before_after.PNG)
+
+However, because at this stage the only item dependent tag used by itm3 is itag1b when itm3 get deleted only this tag is automatically deleted from tax1 as the screen grab below shows:
+
+![item_delete with list_structure after](https://github.com/metafacets/tagm8-vault/blob/master/images/item_delete_with_list_after.PNG)
+
+The remaining new item dependent tags itag1 and itag1a will only get removed if all subsequent items tagged by them later get deleted.
 
 ###Item Tag Deletion
 
