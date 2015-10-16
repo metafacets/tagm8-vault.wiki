@@ -56,9 +56,23 @@ and 3 folksonomy tags:
 
 #Usage
 
-Tags may be updated directly or contextually via Item definition.
+Tags may be updated [directly](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax#direct-tag-updates) or [contextually](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax#contextual-tag-updates) via Item definition.
 
-For compatibility with Command Line interpretation `>` and `<` tag syntax operators are replaced with `\` and `/` respectively.
+## Character substitutions
+
+`\`  for Tag syntax parent-of operator `>`.
+     
+     E.g. `Animal\Mammal`
+
+`/`  for Tag syntax child-of operator `<`.
+
+     E.g. `Mammal/Animal`
+
+`^`  for Item syntax new-line operator `\n`.
+
+     E.g. `Paul Grignon^#Author,Monetary_Reform,Film_Producer`
+
+Command line Tag Syntax uses '\' and `/` for `>` and `<` respectively to avoid conflict with OS pipe operators. Which means Item syntax uses `^` instead of `\n` for content new line.
 
 ##Direct Tag Updates
 
