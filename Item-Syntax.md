@@ -16,10 +16,24 @@ Content lines may optionally include [Contextual Item Tag Syntax](https://github
 
 # Usage
 
-See also [Command > Item Administration and Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#item-administration-and-query)
+## Character substitutions
+
+`\`  for Tag syntax parent-of operator `>`. E.g. Animal\Mammal
+`/`  for Tag syntax child-of operator `<`. E.g. Mammal/Animal
+`^`  for Item syntax new-line operator `\n`. E.g. `Paul Grignon^#Author,Monetary_Reform,Film_Producer`
+
+Since command line Tag Syntax uses '\' and `/` for `>` and `<` respectively to avoid conflict with OS pipe operators its also necessary to use `^` instead of `\n` for Item content new line.
+
+## Examples
 
 The example above may be expressed using any of the following command variants:
 
 `add_item -t mytax -a myalbum -s "Paul Grignon\n#Author,Monetary_Reform,Film_Producer website www.digitalcoin.info"`
 
 `add_item -t mytax -a myalbum -i "Paul Grignon" -c "#Author,Monetary_Reform,Film_Producer website www.digitalcoin.info"`
+
+The example below adds item1 with 2 content lines 1 to myalbum in mytax. It tags item1 with 4 tags, 3 of which (iroot, ibranch1, and ibranch2) are dependent on item usage for their existence:
+
+`add_item -t mytax -a myalbum -s "item1\n+#ibranch1/iroot\ibranch2 #tag1^content line1^content line2"`
+
+See also [Command > Item Administration and Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#item-administration-and-query)
