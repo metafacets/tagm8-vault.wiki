@@ -32,6 +32,8 @@ Content lines may optionally include [Contextual Item Tag Syntax](https://github
 
 Since command line Tag Syntax uses '\' and `/` for `>` and `<` respectively to avoid conflict with OS pipe operators its also necessary to use `^` instead of `\n` for Item content new line.
 
+Be sure to wrap command-line Item syntax within double quotes as shown in the examples below:
+
 ## Examples
 
 The example above may be expressed using any of the following command variants:
