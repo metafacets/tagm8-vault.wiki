@@ -181,6 +181,10 @@ Renames current-tag-name to new-tag-name in taxonomy-name.
 
 Errors are raised if the current-tag-name isn't found in taxonomy-name, or if the new-tag-name is invalid, already taken or is the same as the current-tag-name.
 
+The example below renames shared leaf Tag 'tag3' to 'sharedleaf':
+
+![rename_tag with before and after list_structure](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_rename_with_list_before_after.PNG)
+
 ### Count Tags
 
 `count_tags [-t|--taxonomy <taxonomy-name> -n|--name|--tag <tag-name>]`
@@ -190,6 +194,8 @@ Counts Tags with tag-name if supplied in taxonomy-name if supplied.
 If tag-name isn't supplied it counts Tags in taxonomy-name if supplied, or otherwise in all Taxonomies.
 
 If taxonomy-name isn't supplied it counts tag-name if supplied in all Taxonomies.
+
+![count_tags with list_structure](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_count_with_list_before.PNG)
 
 ### Count Roots
 
@@ -201,6 +207,8 @@ Root Tags have children but no parents. Therefore their count represents the num
 
 The `-t|--taxonomy` flag is mandatory.
 
+![count_roots with list_structure](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_count_roots_with%20list_before.PNG)
+
 ### Count Folksonomies
 
 `count_folksonomies -t|--taxonomy <taxonomy-name>`
@@ -211,6 +219,8 @@ Folksonomy Tags have no parents and no children. They are therefore unstructured
 
 The `-t|--taxonomy` flag is mandatory.
 
+![count_folksonomies with list_structure](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_count_folksonomies_with%20list_before.PNG)
+
 ### Count Links
 
 `count_links -t|--taxonomy <taxonomy-name>`
@@ -218,6 +228,8 @@ The `-t|--taxonomy` flag is mandatory.
 Counts Links between Tags within taxonomy-name. Link counts/Tag counts are a measure of the semantic richness of a Taxonomy.
 
 The `-t|--taxonomy` flag is mandatory.
+
+![count_links with list_structure](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_count_links_with%20list_before.PNG)
 
 ### List Tags
 
@@ -287,6 +299,8 @@ Adds album-name to taxonomy-name.
 
 Errors are raised if album-name is invalid or already taken by taxonomy-name, and if taxonomy-name isn't found.
 
+![add_album with list_albums before and after](https://github.com/metafacets/tagm8-vault/blob/master/images/album_add_with_list_before_after.PNG)
+
 ### Delete Albums
 
 `delete_albums -t|--taxonomy <taxonomy-name> -l|--list <album-list> [-d|--details]`
@@ -298,6 +312,8 @@ Use the optional `-d|--details` switch to itemize the Albums deleted.
 Errors are raised if taxonomy-name isn't found, if it contains no albums, or if none of the albums listed belong to taxonomy-name.
 
 The footer message reports how many of the total number of albums listed were found and deleted.
+
+![delete_albums with list_albums before and after](https://github.com/metafacets/tagm8-vault/blob/master/images/album_delete_with_list_before_after.PNG)
 
 ### Rename Album
 
