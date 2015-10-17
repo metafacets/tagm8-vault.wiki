@@ -68,11 +68,11 @@ Tags may be updated [directly](https://github.com/metafacets/tagm8-vault/wiki/Ta
 
      E.g. `Mammal/Animal`
 
-`^`  for Item syntax new-line operator `\n`.
+`~`  for Item syntax new-line operator `\n`.
 
-     E.g. `Paul Grignon^#Author,Monetary_Reform,Film_Producer`
+     E.g. `Paul Grignon~#Author,Monetary_Reform,Film_Producer`
 
-Command line Tag Syntax uses '\' and `/` for `>` and `<` respectively to avoid conflict with OS pipe operators. Which means Item syntax uses `^` instead of `\n` for content new line.
+Command line Tag Syntax uses '\' and `/` for `>` and `<` respectively to avoid conflict with OS pipe operators. Which means Item syntax uses `~` instead of `\n` for content new line.
 
 ##Direct Tag Updates
 
@@ -126,7 +126,7 @@ See also [Commands > Item Administration and Query](https://github.com/metafacet
 
 ###Item Tag Definition
 
-`add_item -t tax1 -a alm1 -s "itm3^+#itag1\itag1a\itag1b, #itag1b\sharedleaf^content3.1^contant3.2"` adds new itm3 to alm1 tagged by itag1b and sharedleaf. It also adds itag1, itag1a and itag1b as Item dependent Tags to tax1.
+`add_item -t tax1 -a alm1 -s "itm3~+#itag1\itag1a\itag1b, #itag1b\sharedleaf~content3.1~contant3.2"` adds new itm3 to alm1 tagged by itag1b and sharedleaf. It also adds itag1, itag1a and itag1b as Item dependent Tags to tax1.
 
 In this way Items may be used to define Tag structures which go beyond or supply context for the Tags applied to the Items themselves as illustrated in the screen grab below:
 
