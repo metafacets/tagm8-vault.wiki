@@ -347,7 +347,7 @@ If album-name isn't supplied it lists Albums in taxonomy-name if supplied, or ot
 
 If taxonomy-name isn't supplied it lists Albums with album-name if supplied in all Taxonomies.
 
-Use the optional -r|-reverse switch to sort listed Albums in descending alphabetic order. Otherwise Albums are listed in ascending alphabetic order.
+Use the optional `-r|-reverse` switch to sort listed Albums in descending alphabetic order. Otherwise Albums are listed in ascending alphabetic order.
 
 Use the `-d|--details` switch to include the following columns of Album information in addition to name:
 
@@ -416,7 +416,35 @@ Note both taxonomy-name and album-name are required as Album names are only uniq
 
 ### Count Items
 
+`count_items [-t|--taxonomy <taxonomy-name> -a|--album = <album-name> -i|--item <item-name> -d -r]`
+
+Counts Items within the supplied scope which includes none or any of taxonomy-name, album-name or item-name. So if item-name isn't supplied it counts Items within album-name if supplied and taxonomy-name if supplied. If album-name isn't supplied it counts item-name if supplied within taxonomy-name if supplied. And so on.
+
+![item_count with list_items before](https://github.com/metafacets/tagm8-vault/blob/master/images/item_count_with_list_before.PNG)
+
 ### List Items
+
+`list_items [-t|--taxonomy <taxonomy-name> -a|--album = <album-name> -i|--item <item-name> -d -r -c|--content -f|--fullnames = no|bottomup|topdown]`
+
+Lists Items within the supplied scope which includes none or any of taxonomy-name, album-name or item-name. So if item-name isn't supplied it lists Items within album-name if supplied and taxonomy-name if supplied. If album-name isn't supplied it lists item-name if supplied within taxonomy-name if supplied. And so on.
+
+Use the optional `-r|-reverse` switch to sort listed Items in descending alphabetic order. Otherwise Items are listed in ascending alphabetic order.
+
+Use the `-d|--details` switch to include the following columns of Item information in addition to name:
+
+* Taxonomy name, if the `--fullnames` flag is set to `no` or unspecified.
+* Album name, if the `--fullnames` flag is set to `no` or unspecified.
+* Tag count.
+
+Set the `--fullnames` flag for return of Albums names as follows:
+
+* `topdown` for Album names to be fully resolved top-down = taxonomy-name.album-name
+* `bottomup` for Album names to be fully resolved bottom-up = album-name.taxonomy-name
+* 'no' to use unresolved Album names = album-name. This is the default.
+
+Use the `-c|--content` switch to include item content within the output.
+
+![Various list_items outputs](https://github.com/metafacets/tagm8-vault/blob/master/images/item_list_various.PNG)
 
 ### Query Items
 
