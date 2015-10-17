@@ -366,6 +366,11 @@ Set the `--fullnames` flag for return of Albums names as follows:
 
 ### Add Item
 
+`add_item -t|--taxonomy <taxonomy_name>`
+         `-a|--album <album-name>`
+         `[[-i|--item <item_name> -c|--content <item_content>]|`
+           `-s|--syntax <item_syntax>]`
+
 ### Delete Items
 
 ### Rename Item
