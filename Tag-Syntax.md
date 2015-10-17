@@ -100,6 +100,12 @@ See also [Commands > Adding Tags](https://github.com/metafacets/tagm8-vault/wiki
 
 See also [Commands > Deleting tags](https://github.com/metafacets/tagm8-vault/wiki/Commands#deleting-tags)
 
+###Renaming Tags
+
+`rename_tag -t|--taxonomy <taxonomy-name> -c|--current|--tag <current-tag-name> -n|--new <new-tag-name>` changes `current-tag-name` to `new-tag-name` in `taxonomy-name`.
+
+See also [Commands > Rename Tag](https://github.com/metafacets/tagm8-vault/wiki/Commands#rename-tag)
+
 ###Unlinking Tags
 
 As yet there is no unlink command.
