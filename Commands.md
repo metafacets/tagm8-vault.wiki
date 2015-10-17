@@ -366,14 +366,53 @@ Set the `--fullnames` flag for return of Albums names as follows:
 
 ### Add Item
 
-`add_item -t|--taxonomy <taxonomy_name>`
-         `-a|--album <album-name>`
-         `[[-i|--item <item_name> -c|--content <item_content>]|`
-           `-s|--syntax <item_syntax>]`
+`add_item -t|--taxonomy <taxonomy_name> -a|--album <album-name> [[-i|--item <item_name> -c|--content <item_content>]|-s|--syntax <item_syntax>]`
+
+Adds Item item-name with item-content to Album album-name.
+
+Item content may comprise multiple lines and embed Tag syntax for [Item Tagging](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax#item-tagging) or [Item Dependent Tag Definition](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax#item-tag-definition).
+
+Use the `--syntax` flag as an alternative to the combination of --item and --content flags where the first line of syntax is the item-name followed by item-content lines.
+
+Note both taxonomy-name and album-name are required as Album names are only unique to their Taxonomy. Thus errors are raised if taxonomy-name or album-name are missing, empty or not found and if either item-name plus item-content or item-syntax are missing, invalid or item-name already taken.
+
+Note the following requirements of item-content and item-syntax for OS command-line compliance:
+
+* [Character Substitutions](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax#character-substitutions)
+
+* ensure they are double quoted.
+
+The screen grab below adds new itm3 to alm1 tagged by itag1b and sharedleaf. It also adds itag1, itag1a and itag1b as Item dependent Tags to tax1:
+
+![item_add with list_structure and item_list before and after](https://github.com/metafacets/tagm8-vault/blob/master/images/item_add_with_lists_before_after.PNG)
 
 ### Delete Items
 
+`delete_items -t|--taxonomy <taxonomy-name> -a|--album <album-name> -l|--list <item-list> [-d|--details]`
+
+Deletes the Items listed in item-list found in album-name of taxonomy-name.
+
+Use the optional `-d|--details` switch the itemize the Items deleted.
+
+Note both taxonomy-name and album-name are required as Album names are only unique to their Taxonomy. Thus errors are raised if either taxonomy-name or album-name are missing, empty, not found, contain no items or none of those specified in item-list.
+
+The footer message reports how many of the total number of Items listed were found and subsequently deleted.
+
+Item dependent Tags will get deleted when the last Item using them also gets deleted.
+
+The example below shows Item itm3 tagged by itag1b and sharedleaf. The latter of these is the last usage of an Item dependent Tag as the `list-tags` with details shows. So when itm3 is deleted itag1b also gets deleted as the final `list-structure` confirms.
+
+![delete_items with supporting list_structure, list_tags and list_items](https://github.com/metafacets/tagm8-vault/blob/master/images/item_delete_with_list_before_after.PNG)
+
 ### Rename Item
+
+`rename_item -t|--taxonomy <taxonomy-name> -a|--album <album-name> -i|-c|--item|--current <current-item-name> -n|--new <new-item-name>`
+
+Renames current-item-name to new-item-name in album-name of taxonomy-name.
+
+Note both taxonomy-name and album-name are required as Album names are only unique to their Taxonomy. Thus errors are raised if either taxonomy-name or album-name are missing, empty, not found. Errors are also raised if current_item_name is missing, empty or not found and if new-album-name is unchanged, already taken within album-name or invalid.
+
+![item_rename with list_items before and after](https://github.com/metafacets/tagm8-vault/blob/master/images/item_rename_with_list_before_after.PNG)
 
 ### Count Items
 
