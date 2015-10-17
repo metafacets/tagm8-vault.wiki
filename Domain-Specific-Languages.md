@@ -8,4 +8,4 @@ A mix of techniques are used to implement these:
 
 * Query syntax is an internal DSL which means it leverages the Ruby language for parsing and interpreting rather than implementing its own. Here queries are expressed in terms of Tags using Ruby's set operators wherein the Tags are identified and substituted for Items which get evaluated as Ruby expressions.
 * Tag syntax is implemented as a external DSL which means it has its own parser and interpretor.
-* Item syntax uses a very simple parser which simply separates the Item name comprising line 1 from the remainder which representing one or more line of Item content which may also embed Tag syntax.
+* Item syntax uses a very simple parser which simply separates the Item name comprising line 1 from the remainder representing one or more lines of Item content which may also embed Tag syntax.
