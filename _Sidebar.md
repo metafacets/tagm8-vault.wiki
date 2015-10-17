@@ -17,7 +17,7 @@
     * [Tag Admin](https://github.com/metafacets/tagm8-vault/wiki/Commands#tag-administration-and-query)
     * [Album Admin](https://github.com/metafacets/tagm8-vault/wiki/Commands#album-administration-and-query)
     * [Item Admin & Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#item-administration-and-query)
-* Domain Specific Languages
+* [Domain Specific Languages](https://github.com/metafacets/tagm8-vault/wiki/Domain-Specific-Languages)
   * [Item Syntax](https://github.com/metafacets/tagm8-vault/wiki/Item-Syntax)
   * [Tag Syntax](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax)
   * [Query Syntax](https://github.com/metafacets/tagm8-vault/wiki/Query-Syntax)
