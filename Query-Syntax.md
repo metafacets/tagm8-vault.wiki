@@ -24,19 +24,33 @@ where:
 
 # Usage
 
+## Character substitutions
+
+Use the following character substitutions in command-line query-syntax for compliance with OS command-line parsing.
+
+`+`  for Tag syntax parent-of operator `&`.
+     
+     E.g. `Animal&Pet`
+
+`,`  for Tag syntax child-of operator `|`.
+
+     E.g. `Mammal,Rodent`
+
+## Examples
+
 The example query syntax above may be evaluated with the following commands:
 
 `query -t mytax -a myalbum -q Primate`
 
 `query -t mytax -a myalbum -q !Primate`
 
-`query -t mytax -a myalbum -q Primate|Bat|Cartilaginous_fish`
+`query -t mytax -a myalbum -q Primate,Bat,Cartilaginous_fish`
 
-`query -t mytax -a myalbum -q (Primate|Fish)&Pet`
+`query -t mytax -a myalbum -q (Primate,Fish)+Pet`
 
-`query -t mytax -a myalbum -q Primate&!Pet`
+`query -t mytax -a myalbum -q Primate+!Pet`
 
-`query -t mytax -a myalbum -q Primate&!(Pet|Zoo)`
+`query -t mytax -a myalbum -q Primate+!(Pet,Zoo)`
 
 The taxonomy and album flags are optional, if omitted results will span albums or taxonomies.
 
