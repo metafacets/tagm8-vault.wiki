@@ -30,7 +30,7 @@ Use the following character substitutions in command-line query-syntax for compl
 
 `+`  for Tag syntax parent-of operator `&`.
      
-     E.g. `Animal&Pet`
+     E.g. `Animal+Pet`
 
 `,`  for Tag syntax child-of operator `|`.
 
