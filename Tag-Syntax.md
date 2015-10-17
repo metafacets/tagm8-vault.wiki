@@ -82,11 +82,15 @@ See also [Commands > Tag Administration and Query](https://github.com/metafacets
 
 ###Adding Tags
 
-`add_tags -t taxonomy-name -s tag-syntax` adds Tags to the specified Taxonomy using the supplied syntax. New Tags and or structure get instantiated. For example:
+`add_tags -t taxonomy-name -s tag-syntax` adds Tags to the specified Taxonomy using the supplied syntax. New Tags and or structure get instantiated.
 
-On the empty taxonomy mytax `add-tags -t mtax -s A,B` adds 2 folksonomy Tags A and B.
+The screen grab below shows Taxonomy tax1 comprising a simple hierarchy of structured tags with root tag1 and 2 folksonomy Tags tag2 and tag3. Descendant Tags are then added to tag2 using `add_tags` transforming it into a second hierarchy root as follows:
 
-`add_tags -t mtax -s A\B,C` will then make existing Tag B a child of existing Tag A converting these from folksonomy to structured Tags and add new folksonomy Tag C.
+![add_tags with list_structure before and after](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_add_details_with_list_before_after.PNG)
+
+The screen grab below shows the remaining folksonomy Tag tag3 being refactored as a common leaf to both Tag hierarchies:
+
+![add_tags with list structure before and after](https://github.com/metafacets/tagm8-vault/blob/master/images/tag_add_details_with_list_before_after_2.PNG)
 
 See also [Commands > Adding Tags](https://github.com/metafacets/tagm8-vault/wiki/Commands#adding-tags)
 
