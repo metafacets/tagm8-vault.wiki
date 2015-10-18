@@ -15,4 +15,4 @@ Tagm8-vault DSLs employ a mix of these strategies as follows:
 * Tag syntax is largely implemented as a external DSL to support its unique tag hierarchy operators. Ruby array syntax is leveraged to represent siblings. Actioning the DDL once parsed leverages Taxonomy and Tag classes.
 * Item syntax uses a very simple parser which simply separates the Item name comprising line 1 from the remainder representing one or more lines of Item content which may also embed Tag syntax.
 
-Command-line usages of these is implemented using Dave Thomas's GLI gem with character substitutions for OS compatibility actions using [GLI's flag accept syntax](https://github.com/davetron5000/gli/wiki/Declaring-flags-and-switches#examples-with-accept).
+Command-line usages of these is implemented using a 3rd party DSL, specifically [David Copeland's GLI gem](https://github.com/davetron5000/gli) with character substitutions for OS compatibility actions using [GLI's flag accept syntax](https://github.com/davetron5000/gli/wiki/Declaring-flags-and-switches#examples-with-accept).
