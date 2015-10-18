@@ -10,6 +10,6 @@
   * bespoke tagm8 console supporting native Tag, Item and Query syntax.
 * Full threaded upgrade to the current DRuby server.
 * Remove configurable debug output lines from source
-* Remote JavaFX GUI client to be implemented using either JRubyFX or native Java FX 8 or Scala variant?
+* Remote JavaFX GUI client to be implemented using either JRubyFX, native Java FX 8 or ScalaFX?
 * Semantic Server support for nested user defined attributes and querying.
 * Mobile and desktop platform integration for media tagging, browse and query.
