@@ -18,19 +18,11 @@ Content lines may optionally include [Contextual Item Tag Syntax](https://github
 
 ## Character substitutions
 
-`\`  for Tag syntax parent-of operator `>`.
-     
-     E.g. `Animal\Mammal`
-
-`/`  for Tag syntax child-of operator `<`.
-
-     E.g. `Mammal/Animal`
-
 `~`  for Item syntax new-line operator `\n`.
 
      E.g. `Paul Grignon^#Author,Monetary_Reform,Film_Producer`
 
-Since command line Tag Syntax uses '\' and `/` for `>` and `<` respectively to avoid conflict with OS pipe operators its also necessary to use `~` instead of `\n` for Item content new line.
+For embedded tag-syntax see also [Tag Syntax > Character Substitutions](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax#character-substitutions).
 
 Be sure to wrap command-line Item syntax within double quotes as shown in the examples below:
 
