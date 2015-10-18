@@ -7,8 +7,8 @@
   * Unlink-tags
   * Move-tag
 * Deploy:
-  * tagm8-command as ruby executable (without bundle) or a JAR using JRuby.
-  * tagm8-vault as ruby gem or JAR as alternatives to its current deployment as a Ruby executable.
+  * tagm8-command as a standalone Ruby executable (without bundle) or a JAR using JRuby.
+  * tagm8-vault as a standalone Ruby executable (without a development environment), a Ruby gem or a JAR.
 * Full threaded upgrade to the current DRuby server.
 * Remove configurable debug output lines from source
 * Remote JavaFX GUI client to be implemented using either JRubyFX or native Java FX 8 or Scala variant?
