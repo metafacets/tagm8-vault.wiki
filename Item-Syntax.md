@@ -20,7 +20,7 @@ Content lines may optionally include [Contextual Item Tag Syntax](https://github
 
 `~`  for Item syntax new-line operator `\n`.
 
-     E.g. `Paul Grignon^#Author,Monetary_Reform,Film_Producer`
+     E.g. `Paul Grignon~#Author,Monetary_Reform,Film_Producer`
 
 For embedded tag-syntax see also [Tag Syntax > Character Substitutions](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax#character-substitutions).
 
