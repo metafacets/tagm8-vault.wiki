@@ -10,17 +10,24 @@ Tagged records may be queried using Domain Specific Query Language (DSQL) by com
 
 `(Primate|Fish)&Pet`
 
-`Primate&!Pet`
+`Primate-Pet`
 
-`Primate&!(Pet|Zoo)`
+`Primate-(Pet|Zoo)`
 
 where:
 
 `(` and `)` combine logic according to order of evaluation.
 
-`&` and `|` are logical operators. `A & B` represents logical intersection matching only items tagged with both A and B. `A | B` represents logical union matching any items tagged with either A or B or both.
+`&`, `|` and `-` are logical operators as follows:
 
-`!` is the negation operator. `!A` represents anything not tagged with A.
+* `A & B` represents logical intersection matching only items tagged with both A and B.
+* `A | B` represents logical union matching any items tagged with either A or B or both.
+* `A - B` represents logical difference matching items tagged by A but not by B.
+
+The `!` operator isn't supported but can be evaluated instead using the difference operator. For example, given the Taxonomy A > B > C:
+
+   `!C` = `A - B`
+   `B!C` = `B - C`
 
 # Usage
 
