@@ -1,8 +1,6 @@
 * Complete wiki documentation including the following pages:
   * Directed Acyclic Graphs
   * Getting Started section of the Home page with complete worked example
-* Fix:
-  * Query-syntax ! operator
 * New commands:
   * Unlink-tags
   * Move-tag
