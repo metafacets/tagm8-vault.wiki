@@ -22,9 +22,7 @@ The results of commands are automatically verified after execution wherever poss
 
 Thus if a Taxonomy, Tag, Album or Item are reported as having been added, deleted or renamed this will have been automatically confirmed after execution.
 
-# Command Syntax
-
-## Summary
+# Summary
 
 | Construct | Action | Syntax |
 | -------- | ------- | ------ |
@@ -60,6 +58,8 @@ Thus if a Taxonomy, Tag, Album or Item are reported as having been added, delete
 |      | [Count](https://github.com/metafacets/tagm8-vault/wiki/Commands#count-items) | `count_items [-t|--taxonomy <taxonomy-name> -a|--album <album-name> -i|--item <item-name>]` |
 |      | [List](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-items) | `list_items [-t|--taxonomy <taxonomy-name> -a|--album <album-name> -i|--item <item-name> -d|--details -r|--reverse -c|--content -f|--fullnames no|bottomup|topdown]` |
 |      | [Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#query-items) | `query [-t|--taxonomy = -a|--album -q|--query -d|--details -r|--reverse -c|--content -f|--fullnames no|bottomup|topdown]` |
+
+# Detail
 
 ## Database Administration
 
