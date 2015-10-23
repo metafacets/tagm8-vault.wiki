@@ -26,10 +26,44 @@ Thus if a Taxonomy, Tag, Album or Item are reported as having been added, delete
 
 ## Summary
 
-| Command | Syntax |
+| Construct | Action | Syntax |
 |---------|--------|
-| Wipe Database | `wipe` |
-| [Add Taxonomy](https://github.com/metafacets/tagm8-vault/wiki/Commands#adding-a-taxonomy) | `add_taxonomy -t|--taxonomy <taxonomy-name> [-d|--dag <fix|prevent|false>]` |
+| Database | [Wipe](https://github.com/metafacets/tagm8-vault/wiki/Commands#wipe) | `wipe` |
+|----------|----------------------------------------------------------------------|--------|
+| Taxonomy |[Add](https://github.com/metafacets/tagm8-vault/wiki/Commands#adding-a-taxonomy) | `add_taxonomy -t|--taxonomy <taxonomy-name> [-d|--dag <fix|prevent|false>]` |
+|          | [DAG Prevent](https://github.com/metafacets/tagm8-vault/wiki/Commands#prevent-dag-incompatibility) | `dag_prevent -t|--taxonomy <taxonomy-name>` |
+|          | [DAG Fix](https://github.com/metafacets/tagm8-vault/wiki/Commands#fix-dag-incompatibility) | `dag_fix -t|--taxonomy <taxonomy-name>` |
+|          | [DAG False](https://github.com/metafacets/tagm8-vault/wiki/Commands#disable-dag-support) | `dag_false -t|--taxonomy <taxonomy-name>` |
+|          | [DAG?](https://github.com/metafacets/tagm8-vault/wiki/Commands#get-current-dag-support) | `dag? -t|--taxonomy <taxonomy-name>` |
+|          | [Delete](https://github.com/metafacets/tagm8-vault/wiki/Commands#deleting-taxonomies) | `delete_taxonomies -l|--list <taxonomy-name-list> [-d|-details]` |
+|          | [Rename](https://github.com/metafacets/tagm8-vault/wiki/Commands#rename-a-taxonomy) | `rename_taxonomy -c|-t|--current|--taxonomy <taxonomy-name> -n|--new <new-name>` |
+|          | [Count](https://github.com/metafacets/tagm8-vault/wiki/Commands#count-taxonomies) | `count_taxonomies [-t|--taxonomy <taxonomy-name>]` |
+|          | [List](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-taxonomies) | `list_taxonomies [-t|--taxonomy <taxonomy-name> -r|-reverse -d|--details]` |
+|----------|-------------|------------------------------|
+| Tag | [Add](https://github.com/metafacets/tagm8-vault/wiki/Commands#adding-tags) | `add_tags -t|--taxonomy <taxonomy-name> -s|--syntax <tag-syntax> [-d|--details]` |
+|     | [Delete](https://github.com/metafacets/tagm8-vault/wiki/Commands#deleting-tags) | `delete_tags -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-b|--branch -d|--details]` |
+|     | [Rename](https://github.com/metafacets/tagm8-vault/wiki/Commands#rename-tag) | `rename_tag -t|--taxonomy <taxonomy-name> -c|--current|--tag <current-tag-name> -n|--new <new-tag-name>` |
+|     | [Count](https://github.com/metafacets/tagm8-vault/wiki/Commands#count-tags) | `count_tags [-t|--taxonomy <taxonomy-name> -n|--name|--tag <tag-name>]` |
+|     | [Count Roots](https://github.com/metafacets/tagm8-vault/wiki/Commands#count-roots) | `count_roots -t|--taxonomy <taxonomy-name>` |
+|     | [Counts Folksonomies](https://github.com/metafacets/tagm8-vault/wiki/Commands#count-folksonomies) | `count_folksonomies -t|--taxonomy <taxonomy-name>` |
+|     | [Count Links](https://github.com/metafacets/tagm8-vault/wiki/Commands#count-links) | `count_links -t|--taxonomy <taxonomy-name>` |
+|     | [List](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-tags) | `list_tags [-t|--taxonomy <taxonomy-name> -n|--name|--tag <tag> -r|-reverse -d|--details]` |
+|     | [List Structure](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-structure) | `list_structure -t|--taxonomy <taxonomy-name> [-r|--reverse]` |
+|     | [List Ancestors](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-ancestors) | `list_ancestors -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-r|--reverse]` |
+|     | [List Descendants](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-descendants) | `list_descendants -t|--taxonomy <taxonomy-name> -l|--list <tag-list> [-r|--reverse]` |
+|-----|-----|-----|
+| Album | [Add](https://github.com/metafacets/tagm8-vault/wiki/Commands#add-album) | `add_album -a|--album <album-name> -t|--taxonomy <taxonomy-name>` |
+|       | [Delete](https://github.com/metafacets/tagm8-vault/wiki/Commands#delete-albums) | `delete_albums -t|--taxonomy <taxonomy-name> -l|--list <album-list> [-d|--details]` |
+|       | [Rename](https://github.com/metafacets/tagm8-vault/wiki/Commands#rename-album) | `rename_album -t|--taxonomy <taxonomy-name> -a|-c|--album|--current <current-album-name> -n|--new <new-album-name>` |
+|       | [Count](https://github.com/metafacets/tagm8-vault/wiki/Commands#count-albums) | `count_albums [-t|--taxonomy <taxonomy-name> -a|--album <album-name>]` |
+|       | [List](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-albums) | `list_albums [-t|--taxonomy <taxonomy-name> -a|--album <album-name> -d|--details -r|--reverse -f|--fullnames no|bottomup|topdown]` |
+|-------|----|-----|
+| Item | [Add](https://github.com/metafacets/tagm8-vault/wiki/Commands#add-item) | `add_item -t|--taxonomy <taxonomy_name> -a|--album <album-name> [[-i|--item <item_name> -c|--content <item_content>]|-s|--syntax <item_syntax>]` |
+|      | [Delete](https://github.com/metafacets/tagm8-vault/wiki/Commands#delete-items) | `delete_items -t|--taxonomy <taxonomy-name> -a|--album <album-name> -l|--list <item-list> [-d|--details]` |
+|      | [Rename](https://github.com/metafacets/tagm8-vault/wiki/Commands#rename-item) | `rename_item -t|--taxonomy <taxonomy-name> -a|--album <album-name> -i|-c|--item|--current <current-item-name> -n|--new <new-item-name>` |
+|      | [Count](https://github.com/metafacets/tagm8-vault/wiki/Commands#count-items) | `count_items [-t|--taxonomy <taxonomy-name> -a|--album <album-name> -i|--item <item-name> -d|--details -r|--reverse]` |
+|      | [List](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-items) | `list_items [-t|--taxonomy <taxonomy-name> -a|--album <album-name> -i|--item <item-name> -d|--details -r|--reverse -c|--content -f|--fullnames no|bottomup|topdown]` |
+|      | [Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#query-items) | `query [-t|--taxonomy = -a|--album -q|--query -d|--details -r|--reverse -c|--content -f|--fullnames no|bottomup|topdown]` |
 
 ## Taxonomy Administration
 
