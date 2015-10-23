@@ -24,6 +24,13 @@ Thus if a Taxonomy, Tag, Album or Item are reported as having been added, delete
 
 # Command Syntax
 
+## Summary
+
+| Command | Syntax |
+|---------|--------|
+| Wipe Database | `wipe` |
+| [Add Taxonomy](https://github.com/metafacets/tagm8-vault/wiki/Commands#adding-a-taxonomy) | `add_taxonomy -t|--taxonomy <taxonomy-name> [-d|--dag <fix|prevent|false>]` |
+
 ## Taxonomy Administration
 
 ### Wipe
@@ -448,7 +455,7 @@ Use the `-c|--content` switch to include item content within the output.
 
 ### Query Items
 
-query [-t|--taxonomy = <taxonomy-name> -a|--album <album-name> -q|--query <query-syntax> -d -c -f|--fullnames no|bottomup|topdown]
+`query [-t|--taxonomy = <taxonomy-name> -a|--album <album-name> -q|--query <query-syntax> -d -c -f|--fullnames no|bottomup|topdown]`
 
 Queries Items matching query-syntax within the supplied scope which includes none or any of taxonomy-name, album-name or item-name. So if item-name isn't supplied it lists Items within album-name if supplied and taxonomy-name if supplied. If album-name isn't supplied it lists item-name if supplied within taxonomy-name if supplied. And so on.
 
