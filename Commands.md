@@ -61,13 +61,15 @@ Thus if a Taxonomy, Tag, Album or Item are reported as having been added, delete
 |      | [List](https://github.com/metafacets/tagm8-vault/wiki/Commands#list-items) | `list_items [-t|--taxonomy <taxonomy-name> -a|--album <album-name> -i|--item <item-name> -d|--details -r|--reverse -c|--content -f|--fullnames no|bottomup|topdown]` |
 |      | [Query](https://github.com/metafacets/tagm8-vault/wiki/Commands#query-items) | `query [-t|--taxonomy = -a|--album -q|--query -d|--details -r|--reverse -c|--content -f|--fullnames no|bottomup|topdown]` |
 
-## Taxonomy Administration
+## Database Administration
 
 ### Wipe
 
 `$ wipe`
 
 Wipes the entire database including all Taxonomies and records held in Albums and Items.
+
+## Taxonomy Administration
 
 ### Adding a Taxonomy
 
