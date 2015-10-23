@@ -24,7 +24,7 @@ Thus if a Taxonomy, Tag, Album or Item are reported as having been added, delete
 
 # Summary
 
-| Domain Specific Language |
+| [Domain Specific Language](https://github.com/metafacets/tagm8-vault/wiki/Domain-Specific-Languages) |
 | ------------------------ |
 | [Item syntax](https://github.com/metafacets/tagm8-vault/wiki/Item-Syntax) |
 | [Tag syntax](https://github.com/metafacets/tagm8-vault/wiki/Tag-Syntax) |
