@@ -5,7 +5,7 @@
   * Unlink-tags
   * Move-tag
 * Deploy:
-  * tagm8-command as a standalone Ruby executable (without bundle) or a JAR using JRuby.
+  * REPL for tagm8 (supporting native DSL syntaxes).
   * tagm8-vault as a standalone Ruby executable (without a development environment), a Ruby gem or a JAR.
   * bespoke tagm8 console supporting native Tag, Item and Query syntax.
 * Full threaded upgrade to the current DRuby server.
