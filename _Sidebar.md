@@ -13,7 +13,7 @@
     * [Result](https://github.com/metafacets/tagm8-vault/wiki/Commands#result)
     * [Verification](https://github.com/metafacets/tagm8-vault/wiki/Commands#verification)
   * [Summary](https://github.com/metafacets/tagm8-vault/wiki/Commands#summary)
-  * [Syntax](https://github.com/metafacets/tagm8-vault/wiki/Commands#command-syntax)
+  * [Detail](https://github.com/metafacets/tagm8-vault/wiki/Commands#detail)
     * [Database Admin](https://github.com/metafacets/tagm8-vault/wiki/Commands#database-administration)
     * [Taxonomy Admin](https://github.com/metafacets/tagm8-vault/wiki/Commands#taxonomy-administration-and-query)
     * [Tag Admin](https://github.com/metafacets/tagm8-vault/wiki/Commands#tag-administration-and-query)
