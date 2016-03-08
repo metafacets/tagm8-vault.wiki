@@ -26,7 +26,7 @@ where:
 
 The `!` operator isn't supported but can be evaluated instead using the difference operator. For example, given the Taxonomy A > B > C:
 
-   `!C` = `A - B`
+   `!C` = `A - C`
 
    `B!C` = `B - C`
 
